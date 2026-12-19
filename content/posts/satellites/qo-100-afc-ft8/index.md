@@ -69,9 +69,31 @@ Le LNB de la parabole convertit le signal reçu vers une fréquence accessible �
 
 Les fréquences proviennent du [plan de bande de l’AMSAT-DL](https://amsat-dl.org/en/p4-a-nb-transponder-bandplan-and-operating-guidelines/). Sur mon profil OpenWebRX+ 1.2.133, la clé échantillonne à 1 024 000 échantillons par seconde autour de 10 489,700 MHz. Les trois balises et le trafic tiennent dans la même fenêtre. Une seule clé suffit.
 
-### Accrocher les balises
+### Que se passe-t-il si le LNB redémarre à froid ?
 
-Au démarrage, le programme recherche les quatre raies possibles des deux balises CW dans une plage de ±120 kHz. Pour valider l’acquisition, il demande au moins trois raies concordantes et deux mesures cohérentes. Si les balises restent un moment sur une même tonalité, le verrouillage peut prendre quelques secondes.
+Au retour du courant, la fréquence de l’oscillateur du LNB peut être assez loin de celle qu’il avait après plusieurs heures de fonctionnement. Si le logiciel a conservé la dernière dérive, il s’en sert pour départager les candidats. Il attend toujours de retrouver les balises avant d’appliquer une nouvelle correction.
+
+J’ai élargi la recherche de ±120 kHz à **−308 kHz jusqu’à +208 kHz** sur mon profil. Pourquoi cette différence entre le bas et le haut ? La balise centrale se trouve 50 kHz au-dessus du centre de la capture. Les balises CW sont donc à −200 et +300 kHz. Avec 512 kHz de chaque côté et 4 kHz de marge pour chaque canal, il reste davantage de place vers le bas. Près des bords, la sensibilité de la clé peut limiter la portée réelle de la recherche.
+
+Toutes les demi-secondes, le programme cherche au moins trois des quatre raies possibles des deux balises CW. Il faut deux estimations cohérentes pour accepter la nouvelle fréquence. Si la tête se coupe alors que le serveur continue de tourner, l’AFC passe en maintien, puis relance la recherche large. Au retour du signal, elle peut se recaler directement sur les balises.
+
+### Lire ou masquer l’indicateur
+
+{{< figure src="bouton-afc.png" width="278" alt="Bouton AFC à droite du sélecteur SAT QO-100 dans le panneau du récepteur" caption="Un clic sur AFC à droite du profil affiche ou masque l’encart. La croix le ferme aussi." >}}
+
+Le navigateur mémorise le choix d’affichage quand le stockage local est disponible. Je peux ainsi libérer toute la cascade sur le téléphone et garder les mesures visibles sur le PC. **La correction reste active** pour tous les auditeurs.
+
+{{< figure src="rechauffement.png" width="440" alt="AFC verrouillée pendant le réchauffement estimé, avec la pente sur cinq secondes et le compteur de stabilité" >}}
+
+Sur cette capture, l’AFC est déjà verrouillée. Le résidu vaut −0,01 Hz alors que la dérive varie encore de −8,79 Hz par seconde en moyenne sur cinq secondes. Le compteur reste donc à zéro, même si le signal corrigé est bien calé.
+
+**Réchauffement estimé** signifie que le logiciel observe la stabilité en fréquence. Je n’ai pas de sonde de température dans la tête. Pendant cette phase, le logiciel tient compte de la pente rapide de la dérive avant d’affiner la mesure. Quand la pente sur cinq secondes reste dans ±5 Hz/s pendant 30 secondes de mesures valides, l’affichage passe à **Suivi fin FT8 · stable**. Les corrections restent espacées de 25 ms dans les deux modes.
+
+### Retour des balises après une coupure
+
+Pour tester une reprise difficile, j’ai décalé un enregistrement réel à +180 kHz, simulé une montée de 70 Hz/s puis inséré trois secondes de silence. Au retour du signal à −303 kHz, l’AFC a repris le verrouillage en une seconde sur cet essai.
+
+J’ai ensuite redémarré OpenWebRX+ en laissant le LNB alimenté. La dérive mémorisée était de +3 726 Hz. Au premier verrouillage, elle atteignait +3 897 Hz. Le suivi fin s’est enclenché environ 58 secondes plus tard. Sur une minute après acquisition, les 597 contrôles combinés sont restés sous 1 Hz. Les [résultats détaillés du démarrage](https://github.com/Telectroboy/qo100-afc/blob/main/MESURES.md) incluent les vérifications par balise. Il reste à faire l’essai après refroidissement physique complet du LNB.
 
 ### Retrouver la dérive au milieu du Morse
 
