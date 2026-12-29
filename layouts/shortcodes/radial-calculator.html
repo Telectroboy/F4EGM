@@ -1,0 +1,16 @@
+{{- $src := "outils/radiales/index.html" | relURL -}}
+{{- $id := printf "radial-calculator-%d" .Ordinal -}}
+<section aria-label="Calculateur de radiales F4EGM">
+  <iframe id="{{ $id }}" src="{{ $src }}" title="Calculateur interactif de radiales HF" style="width:100%;height:1450px;border:1px solid var(--border,#becbcf);border-radius:12px;" loading="lazy"></iframe>
+  <p><a href="{{ $src }}" target="_blank" rel="noopener">Ouvrir le calculateur en plein écran</a></p>
+</section>
+<script>
+(function(){
+ const frame=document.getElementById({{ $id | jsonify | safeJS }});
+ window.addEventListener("message",function(e){
+  if(e.origin!==window.location.origin||e.source!==frame.contentWindow||!e.data||e.data.type!=="f4egm-radiales-size")return;
+  const h=Number(e.data.height);
+  if(Number.isFinite(h)&&h>=200&&h<=6000)frame.style.height=Math.ceil(h)+"px";
+ });
+})();
+</script>

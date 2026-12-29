@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de radiales HF | F4EGM</title>
+<link rel="stylesheet" href="style.css">
+<script src="calculs.js" defer></script><script src="interface.js" defer></script>
+</head>
+<body>
+<main>
+<header><div class="eyebrow">RADIO & TECH · F4EGM</div><h1>Plan de sol HF</h1><p>Préparer les radiales d'une verticale et explorer les mesures de N6LF.</p></header>
+<nav aria-label="Outils" class="tabs"><button class="tab active" data-tab="geometry" aria-pressed="true">Implantation</button><button class="tab" data-tab="measure" aria-pressed="false">Mesures N6LF</button></nav>
+<section id="geometry">
+<div class="panel presets"><label for="preset">Configuration de départ</label><select id="preset"><option value="16,3,0,5">Portable · 16 × 3 m</option><option value="24,4,0,5">Fixe économique · 24 × 4 m</option><option value="32,5,0,5">DX fixe · 32 × 5 m</option><option value="32,6,0,5" selected>DX fixe · 32 × 6 m</option><option value="48,5,0,5">Renforcée · 48 × 5 m</option><option value="16,5,16,8">Mixte · 16 × 5 m + 16 × 8 m</option><option value="custom">Personnalisée</option></select></div>
+<div class="layout">
+<div class="panel">
+<h2>Configuration des fils</h2>
+<div class="group"><div class="groupname"><span class="dot teal"></span>Groupe A</div><div class="fields"><label>Nombre<input id="n1" type="number" min="1" max="128" step="1" value="32"></label><label>Longueur (m)<input id="l1" type="number" min=".5" max="40" step=".1" value="6"></label></div></div>
+<div class="group"><div class="groupname"><span class="dot orange"></span>Groupe B (optionnel)</div><div class="fields"><label>Nombre<input id="n2" type="number" min="0" max="127" step="1" value="0"></label><label>Longueur (m)<input id="l2" type="number" min=".5" max="40" step=".1" value="5"></label></div></div>
+<div class="fields"><label>Budget de fil (m)<input id="budget" type="number" min="0" max="6000" step="1" value="200"></label><label>Marge de coupe (%)<input id="reserve" type="number" min="0" max="100" step="1" value="4"></label></div>
+<label class="arc-label" for="arc">Angle de déploiement <output id="arcLabel">360°</output></label><input id="arc" type="range" min="30" max="360" step="15" value="360">
+<p class="hint">Les fils des deux groupes sont répartis de façon alternée. Le secteur n'est qu'une représentation géométrique du terrain.</p>
+<div id="error" role="alert" hidden></div></div>
+<div class="panel visual"><h2>Vue de dessus</h2><svg id="map" role="img" aria-label="Vue de dessus des radiales" viewBox="0 0 360 360"></svg><div class="legend"><span><span class="dot teal"></span> Groupe A</span><span><span class="dot orange"></span> Groupe B</span><span>● Platine</span></div></div>
+</div>
+<div class="metrics" aria-live="polite">
+<div class="metric"><label>Fil utile</label><strong id="total">192 m</strong></div><div class="metric"><label>Avec marge</label><strong id="needed">199,68 m</strong></div><div class="metric"><label>Solde</label><strong id="remaining">0,32 m</strong></div><div class="metric"><label>Radiales</label><strong id="count">32</strong></div><div class="metric"><label>Cosses / 4 fils</label><strong id="lugs">8</strong></div><div class="metric"><label>Diamètre enveloppe</label><strong id="diameter">12 m</strong></div><div class="metric"><label>Écart angulaire</label><strong id="angle">11,25°</strong></div>
+</div>
+<section class="panel tablepanel"><h2>Répartir le même budget de cuivre</h2><p class="hint">Longueur disponible par fil, marge déduite. La comparaison ne prédit pas le gain RF.</p><div class="scroll"><table><thead><tr><th>Radiales</th><th>Longueur disponible</th><th>Cosses*</th><th>Enveloppe</th></tr></thead><tbody id="comparison"></tbody></table></div><p class="hint">* Regroupement théorique de quatre fils par cosse ; vérifier la capacité et la place des cosses.</p></section>
+<section class="panel tablepanel"><h2>Longueur électrique de référence</h2><p class="hint">Quart d'onde dans le vide, non corrigé du couplage au sol. Le rapport affiché ne signifie pas que les fils doivent être résonants.</p><div class="scroll"><table><thead><tr><th>Bande</th><th>Fréquence</th><th>λ/4</th><th>Groupe A / λ</th><th>Groupe B / λ</th></tr></thead><tbody id="bands"></tbody></table></div></section>
+<div class="actions"><button id="export" class="primary">Exporter la configuration CSV</button><button id="reset">Réinitialiser</button></div>
+</section>
+<section id="measure" hidden>
+<div class="panel"><h2>Monobande · 7,2 MHz</h2><p>Mesures N6LF, QEX janvier-février 2009, partie 2, tableau 4. Référence commune : quatre fils de 10,06 m.</p><svg id="chart" role="img" aria-label="Comparaison des mesures à 7,2 MHz" viewBox="0 0 540 310"></svg><div class="legend"><span><span class="dot navy"></span>10,06 m</span><span><span class="dot teal"></span>6,40 m</span></div>
+<div class="scroll"><table><thead><tr><th>Radiales</th><th>10,06 m</th><th>6,40 m</th></tr></thead><tbody id="data40"></tbody></table></div></div>
+<div class="panel"><h2>Équivalent de puissance</h2><div class="fields"><label>Puissance acceptée (W)<input id="power" type="number" min="1" max="10000" value="100"></label><label>Longueur mesurée<select id="series"><option value="long">10,06 m</option><option value="short">6,40 m</option></select></label><label>Référence (radiales)<select id="refN"><option>4</option><option>8</option><option>16</option><option>32</option></select></label><label>Comparaison (radiales)<select id="targetN"><option>4</option><option>8</option><option selected>16</option><option>32</option></select></label></div><div class="metrics"><div class="metric"><label>Différence mesurée</label><strong id="delta"></strong></div><div class="metric"><label>Puissance équivalente</label><strong id="eq"></strong></div><div class="metric"><label>Rapport</label><strong id="ratio"></strong></div></div><p class="hint">Dans la direction d'essai : puissance qu'il faudrait dans la configuration de référence pour reproduire le signal de comparaison. Ne prédit pas les dB de votre antenne.</p></div>
+<div class="panel"><h2>Multibande · 40 à 10 m</h2><p class="hint">QEX novembre-décembre 2009, partie 6, tableau 3. Référence C2, seize radiales multibandes.</p><div class="scroll"><table><thead><tr><th>Configuration</th><th>40 m</th><th>20 m</th><th>15 m</th><th>10 m</th></tr></thead><tbody id="multi"></tbody></table></div></div>
+<div class="panel"><h2>Radiales surélevées</h2><div class="scroll"><table><thead><tr><th>Configuration, 7,2 MHz</th><th>Signal relatif</th></tr></thead><tbody><tr><td>4 au sol (référence)</td><td>0 dB</td></tr><tr><td>64 au sol</td><td>+5,8 dB</td></tr><tr><td>4 à 1,22 m</td><td>+5,9 dB</td></tr></tbody></table></div><p class="hint">Partie 3, figures 1–2. Protocole distinct ; résultats non combinables avec les autres séries.</p></div>
+</section>
+<footer>Outil géométrique, sans moteur NEC ni prévision de rendement. <a href="https://antennasbyn6lf.com/" target="_blank" rel="noopener">Publications de N6LF</a>.</footer>
+</main></body></html>
