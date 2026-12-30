@@ -40,7 +40,7 @@ Il ne se limite pas à mesurer le ROS au pied de l'antenne : il mesure aussi le 
 
 ## 40 mètres : faut-il couper les radiales à un quart d'onde ?
 
-À 7,2 MHz, N6LF compare des fils de 33 pieds (10,06 m environ) et de 21 pieds (6,40 m). Ils sont posés sur le sol. La verticale est ajustée en longueur pour rester résonante au cours de cette série d'essais [1].
+À 7,2 MHz, N6LF compare des fils de 10,06 m et de 6,40 m. Ils sont posés sur le sol. La verticale est ajustée en longueur pour rester résonante au cours de cette série d'essais [1].
 
 | Nombre de radiales | 10,06 m | 6,40 m |
 |---:|---:|---:|
@@ -51,7 +51,7 @@ Il ne se limite pas à mesurer le ROS au pied de l'antenne : il mesure aussi le 
 
 ![Évolution du signal relatif selon le nombre et la longueur des radiales](n6lf-40m-longueurs.png)
 
-*Figure 1. Retracé des mesures de N6LF, QEX, janvier-février 2009, partie 2, tableau 4. Référence commune : quatre radiales de 33 pieds. Les points sont mesurés. Les segments servent uniquement à guider la lecture.*
+*Figure 1. Retracé des mesures de N6LF, QEX, janvier-février 2009, partie 2, tableau 4. Référence commune : quatre radiales de 10,06 m. Les points sont mesurés. Les segments servent uniquement à guider la lecture.*
 
 Le résultat surprenant apparaît avec quatre fils seulement : le raccourcissement des radiales améliore le signal de 3,08 dB. Avec seize fils, la différence entre les deux longueurs n'est plus que de 0,19 dB. À trente-deux fils, elle passe à 0,12 dB en faveur des fils longs.
 
@@ -116,7 +116,7 @@ La famille DX Commander utilise plusieurs radiateurs verticaux raccordés à une
 
 [Voir une installation en jardin chez KC2JAV](https://www.qsl.net/k/kc2jav/KC2JAV/Blog/Entries/2021/4/4_A_most_Excellent_multiband_vertical_antenna.html).
 
-Un autre essai de N6LF [3] compare, sur une verticale 40 m raccourcie avec charge sommitale, seize radiales de 33 pieds à trente-deux de 17 pieds : les niveaux de signal sont très proches. Le nombre de fils varie du simple au double pour un métrage de cuivre presque identique.
+Un autre essai de N6LF [3] compare, sur une verticale 40 m raccourcie avec charge sommitale, seize radiales de 10,06 m à trente-deux de 5,18 m : les niveaux de signal sont très proches. Le nombre de fils varie du simple au double pour un métrage de cuivre presque identique.
 
 Voici quelques configurations que j'envisagerais pour une DX Commander au sol, selon l'espace disponible. Ce sont des choix de conception à évaluer, et non des mesures effectuées sur cette antenne.
 

@@ -30,7 +30,7 @@ Pour chaque moitié de l'antenne, en partant du centre :
 
 La longueur totale est donc d'environ **30,9 m**.
 
-Les dimensions d'origine publiées en unités impériales sont 17 ft 2 in, 16 ft 8 in et 16 ft 10 in. Une version plus ancienne de l'article utilisait des sections proches de 16 ft 6 in. Pour une construction neuve, j'ai retenu ici les dimensions données dans la table multibande publiée avec les mises à jour de W5GI.
+Une version plus ancienne de l’article utilisait des sections proches de 5,03 m. Pour une construction neuve, j'ai retenu ici les dimensions données dans la table multibande publiée avec les mises à jour de W5GI.
 
 ## Le câblage des sections de RG58
 

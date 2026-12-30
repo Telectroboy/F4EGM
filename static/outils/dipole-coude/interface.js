@@ -17,7 +17,7 @@ function tuning(){
  if(!last)return;const m=num('measured'),x=Dipole.mismatch(num('res'),num('react')),g=last.g;
  if(!(m>0)||!x){$('tuning').textContent='Saisir une fréquence et une résistance positives.';return;}
  const next=g.L*m/g.f,change=(next-g.L)/2;
- $('tuning').textContent='Longueur corrigée ≈ '+fmt(next,3)+' m · '+(change>=0?'ajouter':'retirer')+' environ '+fmt(Math.abs(change)*100,1)+' cm par bras · ROS 50 Ω : '+fmt(x.swr)+' · puissance réfléchie : '+fmt(100*x.reflected,1)+' % · perte de désadaptation : '+fmt(x.loss)+' dB.';
+ $('tuning').textContent='Longueur corrigée ≈ '+fmt(next,3)+' m · '+(change>=0?'ajouter':'retirer')+' environ '+fmt(Math.abs(change),3)+' m par bras · ROS 50 Ω : '+fmt(x.swr)+' · puissance réfléchie : '+fmt(100*x.reflected,1)+' % · perte de désadaptation : '+fmt(x.loss)+' dB.';
 }
 function refresh(){
  try{const o={f:num('f'),L:num('L'),W:$('mode').value==='straight'?num('L'):num('W'),mode:$('mode').value,h:num('h'),ground:$('ground').value==='true',az:num('az'),el:num('el')};if(o.f<1.8||o.f>30||o.el<0||o.el>90||o.az<0||o.az>360)throw Error('Fréquence 1,8–30 MHz, azimut 0–360°, élévation 0–90°.');last=Dipole.analyse(o);const {g,a,b}=last,peak=Math.max(a.peak,b.peak);

@@ -9,7 +9,7 @@ tags: ["HF", "Antennes", "Dipôle", "40m", "DX", "W4RNL", "NEC"]
 categories: ["Antennes"]
 cover:
   image: "geometrie.png"
-  alt: "Dipôle droit et dipôle en U de 66 pieds dans un jardin de 45 pieds"
+  alt: "Dipôle droit et dipôle en U de 20,12 m dans un jardin de 13,72 m"
   relative: true
   hiddenInSingle: true
 ---
@@ -24,20 +24,20 @@ On retrouve un résultat du même ordre dans les travaux de L. B. Cebik, W4RNL. 
 
 ## 1. Le cas montré dans la vidéo
 
-Vers la 36ᵉ seconde, on voit un dipôle alimenté au centre, une section droite de 40 pieds et deux extrémités de 13 pieds, rabattues dans la même direction le long des limites du jardin. L'ensemble s'inscrit dans une largeur de 45 pieds. Vers 42 secondes apparaît la valeur de 1/3 dB. La vidéo illustre aussi des extrémités qui pendent, le réglage progressif du ROS et la nécessité de garder les pointes des fils hors de portée.
+Vers la 36ᵉ seconde, on voit un dipôle alimenté au centre, une section droite de 12,19 m et deux extrémités de 3,96 m, rabattues dans la même direction le long des limites du jardin. L'ensemble s'inscrit dans une largeur de 13,72 m. Vers 42 secondes apparaît la valeur de 1/3 dB. La vidéo illustre aussi des extrémités qui pendent, le réglage progressif du ROS et la nécessité de garder les pointes des fils hors de portée.
 
-| Dimension | Pieds | Mètres |
-|---|---:|---:|
-| Longueur totale du fil | 66 | 20,1168 |
-| Partie centrale | 40 | 12,192 |
-| Chaque extrémité | 13 | 3,9624 |
-| Largeur du jardin | 45 | 13,716 |
+| Dimension | Longueur (m) |
+|---|---:|
+| Longueur totale du fil | 20,1168 |
+| Partie centrale | 12,192 |
+| Chaque extrémité | 3,9624 |
+| Largeur du jardin | 13,716 |
 
-Si l'antenne est centrée dans le jardin, il reste 0,762 m de marge de chaque côté (au sens géométrique seulement, pas une distance de sécurité). Il faut aussi réserver au moins la profondeur nécessaire aux deux retours et aux attaches isolantes. La partie centrale représente 40/66 = 60,6 % de la longueur totale. L’envergure diminue de 39,4 % par rapport à la même longueur déroulée, sans supprimer du fil.
+Si l'antenne est centrée dans le jardin, il reste 0,762 m de marge de chaque côté (au sens géométrique seulement, pas une distance de sécurité). Il faut aussi réserver au moins la profondeur nécessaire aux deux retours et aux attaches isolantes. La partie centrale représente 12,192/20,1168 = 60,6 % de la longueur totale. L’envergure diminue de 39,4 % par rapport à la même longueur déroulée, sans supprimer du fil.
 
 ![Dimensions de la configuration de la vidéo, schéma original F4EGM](geometrie.png)
 
-L'ARRL donne la relation de départ 468/f en pieds, soit 142,6464/f en mètres [1]. On l'arrondit souvent à 143/f. Pour 7,100 MHz :
+La formule de départ de l’ARRL [1] donne une longueur en mètres de 142,6464/f, avec f en MHz. On l'arrondit souvent à 143/f. Pour 7,100 MHz :
 
 - longueur d'onde dans le vide : λ = 299,792458 / 7,1 = 42,224 m ;
 - demi-onde géométrique : 21,112 m ;
@@ -56,7 +56,7 @@ Le courant est maximal au centre et tend vers zéro aux extrémités. En revanch
 
 ![Distribution de courant approximative et position des coudes](courant.png)
 
-Dans le cas 40 + 13 + 13 ft, le courant au coude vaut cos(π × 40/66 ÷ 2) ≈ 0,580 I₀. Ce n'est pas nul. La partie centrale représente environ 81,5 % de l'intégrale de l'amplitude du courant et 90,7 % de l'intégrale du carré de son amplitude, en utilisant cette loi de courant. Pour un ratio p = W/L :
+Dans le cas du dipôle de 20,1168 m, le courant au coude vaut cos(π × 12,192/20,1168 ÷ 2) ≈ 0,580 I₀. Ce n'est pas nul. La partie centrale représente environ 81,5 % de l'intégrale de l'amplitude du courant et 90,7 % de l'intégrale du carré de son amplitude, en utilisant cette loi de courant. Pour un ratio p = W/L :
 
 - fraction de l'intégrale de |I| : sin(πp/2) ;
 - fraction de l'intégrale de |I|² : p + sin(πp)/π.
@@ -65,25 +65,25 @@ Ces deux proportions ne sont **pas** des pourcentages de puissance rayonnée. Le
 
 ## 3. Les données de W4RNL : que vaut le tiers de décibel ?
 
-Dans *Making a Dipole Fit the Space Available*, Cebik publie plusieurs séries de simulations d'un dipôle 80 m à 35 ft (10,67 m) de hauteur [4]. Il compare des extrémités verticales, horizontales et en zigzag. Les gains sont comparés à 45° d'élévation, pas forcément au maximum sur toute la sphère.
+Dans *Making a Dipole Fit the Space Available*, Cebik publie plusieurs séries de simulations d'un dipôle 80 m à 10,67 m de hauteur [4]. Il compare des extrémités verticales, horizontales et en zigzag. Les gains sont comparés à 45° d'élévation, pas forcément au maximum sur toute la sphère.
 
-| Configuration | Partie centrale (ft) | Total (ft) | Gain à 45° (dBi) | Différence (dB) | R d'alimentation (Ω) |
+| Configuration | Partie centrale (m) | Total (m) | Gain à 45° (dBi) | Différence (dB) | R d'alimentation (Ω) |
 |---|---:|---:|---:|---:|---:|
-| Droit | 131,4 | 131,4 | 3,93 | 0 | 54,7 |
-| Horizontal | 101 | 133,6 | 3,80 | −0,13 | 49,3 |
-| Horizontal | 91 | 134,3 | 3,72 | −0,21 | 45,1 |
-| Horizontal | 81 | 135,0 | 3,56 | −0,37 | 40,9 |
-| Vertical | 101 | 133,2 | 3,51 | −0,42 | 52,4 |
-| Vertical | 91 | 133,6 | 3,16 | −0,77 | 50,9 |
-| Zigzag | 81 | 135,0 | 3,65 | −0,28 | 41,5 |
+| Droit | 40,05 | 40,05 | 3,93 | 0 | 54,7 |
+| Horizontal | 30,78 | 40,72 | 3,80 | −0,13 | 49,3 |
+| Horizontal | 27,74 | 40,93 | 3,72 | −0,21 | 45,1 |
+| Horizontal | 24,69 | 41,15 | 3,56 | −0,37 | 40,9 |
+| Vertical | 30,78 | 40,60 | 3,51 | −0,42 | 52,4 |
+| Vertical | 27,74 | 40,72 | 3,16 | −0,77 | 50,9 |
+| Zigzag | 24,69 | 41,15 | 3,65 | −0,28 | 41,5 |
 
-Données transcrites des tableaux de W4RNL, calcul des différences par soustraction. Sa colonne de taille nominale est la longueur centrale rapportée au dipôle droit de 131,4 ft ; ce n'est pas la part centrale rapportée au fil coudé. Les 81 ft sur 135 ft donnent 60 % du fil coudé, presque exactement la proportion observée dans la vidéo. Un écart de −0,37 dB pour ce cas horizontal conforte donc l'ordre de grandeur annoncé. Il ne valide pas les dimensions exactes de la vidéo : bande, sol, hauteur et paramètres de calcul ne sont pas établis comme identiques.
+Données transcrites des tableaux de W4RNL, calcul des différences par soustraction. Sa colonne de taille nominale est la longueur centrale rapportée au dipôle droit de 40,05 m ; ce n'est pas la part centrale rapportée au fil coudé. Les 24,69 m sur 41,15 m donnent 60 % du fil coudé, presque exactement la proportion observée dans la vidéo. Un écart de −0,37 dB pour ce cas horizontal conforte donc l'ordre de grandeur annoncé. Il ne valide pas les dimensions exactes de la vidéo : bande, sol, hauteur et paramètres de calcul ne sont pas établis comme identiques.
 
 ![Écart de gain à 45 degrés dans les simulations publiées de W4RNL](cebik-comparaison.png)
 
-Le résultat est moins favorable si les extrémités descendent vers le sol. Les données disponibles dans cette série verticale s'arrêtent à 91 ft de partie centrale, soit 68 % du fil coudé : on ne prolonge pas arbitrairement la courbe au-delà.
+Le résultat est moins favorable si les extrémités descendent vers le sol. Les données disponibles dans cette série verticale s'arrêtent à 27,74 m de partie centrale, soit 68 % du fil coudé : on ne prolonge pas arbitrairement la courbe au-delà.
 
-Cebik a aussi étudié les dipôles 40 m en U dans *Half-Length Dipoles*, partie 2 [5]. Pour une réduction plus radicale avec un milieu de 33,33 ft, la longueur totale de fil atteint environ 68,8 ft contre 66,9 ft pour le dipôle droit. Les changements de gain, de largeur du lobe, de résistance au point d'alimentation et de bande passante n'évoluent pas tous de la même façon. Ses travaux comparant plusieurs moteurs de simulation [6] rappellent qu'un coude aigu présente aussi des difficultés de modélisation.
+Cebik a aussi étudié les dipôles 40 m en U dans *Half-Length Dipoles*, partie 2 [5]. Pour une réduction plus radicale avec un milieu de 10,16 m, la longueur totale de fil atteint environ 20,97 m contre 20,39 m pour le dipôle droit. Les changements de gain, de largeur du lobe, de résistance au point d'alimentation et de bande passante n'évoluent pas tous de la même façon. Ses travaux comparant plusieurs moteurs de simulation [6] rappellent qu'un coude aigu présente aussi des difficultés de modélisation.
 
 ### Que représente 0,33 dB ?
 
@@ -97,7 +97,7 @@ Hypothèses : fréquence 7,1 MHz, fil total 20,1168 m, partie centrale 12,192 m,
 
 | Géométrie | Directivité maximale libre (dBi) | Écart vs droit (dB) | Directivité max sur sol idéal, hauteur centrale 10 m (dBi) | Écart vs droit (dB) |
 |---|---:|---:|---:|---:|
-| Droit | 2,12 | 0 | 7,65 | 0 |
+| Droit | 0,65 | 0,00 | 7,65 | 0 |
 | U horizontal | 1,87 | −0,25 | 7,47 | −0,18 |
 | U inversé (pointes en bas) | 1,87 | −0,25 | 7,19 | −0,46 |
 | Z horizontal | 1,99 | −0,13 | 7,55 | −0,10 |
@@ -106,7 +106,7 @@ Résultats du [modèle du calculateur](/outils/dipole-coude/calculs.js), pas de 
 
 ### Simulation NEC-2 sur sol moyen {#simulation-nec}
 
-J’ai ensuite repris les quatre formes dans **nec2c**, avec le même fil de cuivre nu de 20,1168 m et de 1 mm de rayon. Le centre est à 10 m du sol. Le modèle utilise 101 segments, une alimentation centrale sans coaxial et un sol de Sommerfeld-Norton de permittivité relative 13 et de conductivité 0,005 S/m.
+J’ai ensuite repris les quatre formes dans **nec2c**, avec le même fil de cuivre nu de 20,1168 m et de 0,001 m de rayon. Le centre est à 10 m du sol. Le modèle utilise 101 segments, une alimentation centrale sans coaxial et un sol de Sommerfeld-Norton de permittivité relative 13 et de conductivité 0,005 S/m.
 
 Le gain indiqué est celui de l’antenne à 7,1 MHz, à 10° d’élévation et perpendiculairement à la partie centrale. Il tient compte des pertes modélisées, hors désadaptation. Le ROS est calculé pour 50 Ω au point d’alimentation. La dernière colonne indique la fréquence où la réactance s’annule, estimée par interpolation sur un balayage de 6,8 à 7,4 MHz par pas de 10 kHz.
 
@@ -139,7 +139,7 @@ Coudes et capacités parasites modifient la longueur nécessaire. Dans les séri
 
 Construire symétrique, prévoir de la réserve aux extrémités et mesurer l'antenne installée à faible puissance. Un VNA permet de relever R et X ; sans accès au point d'alimentation il faut dé-embedder correctement le câble. La résonance correspond approximativement à X = 0. Le minimum de ROS peut se produire à une autre fréquence.
 
-En première approximation, si le fil résonne à f_mesurée avec une longueur L_actuelle, la longueur corrigée pour f_cible est L_nouvelle ≈ L_actuelle × f_mesurée / f_cible. Exemple : 20,1168 m, résonance à 7,000 MHz, cible 7,100 MHz. On obtient 19,833 m, soit environ 14,2 cm à retirer par bras si on répartit symétriquement. Si la partie centrale est fixe et que l'on retouche uniquement les bouts, le changement de géométrie rend l'approximation moins exacte. Procéder par petites corrections et remesurer.
+En première approximation, si le fil résonne à f_mesurée avec une longueur L_actuelle, la longueur corrigée pour f_cible est L_nouvelle ≈ L_actuelle × f_mesurée / f_cible. Exemple : 20,1168 m, résonance à 7,000 MHz, cible 7,100 MHz. On obtient 19,833 m, soit environ 0,142 m à retirer par bras si on répartit symétriquement. Si la partie centrale est fixe et que l'on retouche uniquement les bouts, le changement de géométrie rend l'approximation moins exacte. Procéder par petites corrections et remesurer.
 
 Le ROS sur câble de 50 Ω se calcule à partir de Γ = (Z−50)/(Z+50), avec ROS = (1+|Γ|)/(1−|Γ|). La puissance réfléchie à la charge vaut |Γ|² de la puissance incidente. Exemple : R=40,9 Ω, X=0 (résistance du U horizontal de W4RNL, supposé résonant) donne ROS ≈ 1,22. Attention : les 40,9 Ω sont issus d'un modèle 80 m, pas une mesure de l'antenne de la vidéo.
 
