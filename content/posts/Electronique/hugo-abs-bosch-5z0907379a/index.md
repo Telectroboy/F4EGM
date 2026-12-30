@@ -4,7 +4,7 @@ date: 2026-10-28T02:00:00+01:00
 draft: false
 description: "Mise sous tension sur établi, analyse CAN et K-Line d'un calculateur ABS Bosch 8.0 5Z0 907 379 A, puis reverse engineering d'une interface VAG K+CAN pour l'utiliser directement sous Linux."
 images:
-  - images/cover.png
+  - https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/cover.png
 tags:
   - ABS
   - Bosch
@@ -20,13 +20,12 @@ categories:
   - Automobile
   - Électronique
 cover:
-  image: "images/cover.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/cover.png"
   alt: "Étude du bloc ABS Bosch 8.0 sur banc Debian"
-  relative: true
   hiddenInSingle: true
 ---
 
-![Bosch ABS 8.0 5Z0 907 379 A sur banc Debian](images/cover.png)
+![Bosch ABS 8.0 5Z0 907 379 A sur banc Debian](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/cover.png)
 
 Je voulais vérifier sur établi le fonctionnement d'un calculateur ABS Bosch 8.0 portant la référence Volkswagen **5Z0 907 379 A**, sans véhicule complet et sans dépendre d'un logiciel de diagnostic Windows.
 
@@ -49,7 +48,7 @@ Pour les essais qui nous intéressent :
 | T38a/7 | K-Line |
 | T38a/13, T38a/38 | masses, suivant schéma/version |
 
-![Câblage du banc](images/cablage-banc.png)
+![Câblage du banc](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/cablage-banc.png)
 
 Sur le +12 V commuté, j'ai mesuré environ **120 mA**. Cette consommation ne prouve pas à elle seule que le calculateur est sain, mais elle confirme qu'une partie de l'électronique est alimentée.
 
@@ -57,7 +56,7 @@ Sur le +12 V commuté, j'ai mesuré environ **120 mA**. Cette consommation ne pr
 
 Le programme autodidactique Volkswagen SSP 349 place le J104 sur le **Drive CAN à 500 kbit/s**.[^ssp349]
 
-![Redessin du réseau Drive CAN de la Fox](images/vw-fox-drive-can-redessin.png)
+![Redessin du réseau Drive CAN de la Fox](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/vw-fox-drive-can-redessin.png)
 
 *Figure redessinée d'après Volkswagen SSP 349, page 32. Le document original est référencé dans les sources.*
 
@@ -71,7 +70,7 @@ Une photo de référence correspondant exactement à la famille de bloc `5Z09073
 
 Avant d'essayer un protocole de diagnostic, j'ai observé CAN-H et CAN-L directement à l'oscilloscope. Une activité était présente, avec les deux lignes qui évoluaient en opposition.
 
-![Forme différentielle CAN](images/can-oscilloscope.png)
+![Forme différentielle CAN](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/can-oscilloscope.png)
 
 À 500 kbit/s, une cellule binaire dure **2 µs**. Cette mesure permet de vérifier le débit sans dépendre du décodage d'un adaptateur USB.
 
@@ -125,13 +124,13 @@ La première écoute brute a donné :
 BUFFER FULL
 ```
 
-![Sortie réelle de l'ELM327](images/terminal-elm327.png)
+![Sortie réelle de l'ELM327](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/terminal-elm327.png)
 
 Le comportement vient d'une limitation importante de l'ELM327. La documentation Elm Electronics indique que `AT MA` place l'interface en écoute silencieuse : en CAN, elle **n'acquitte pas les trames**, sauf si le silent mode est explicitement désactivé avec `CSM0` sur les versions qui disposent de cette commande.[^elm327]
 
 Sur un véhicule complet, d'autres calculateurs acquittent le trafic. Sur un banc composé essentiellement du J104 et de l'ELM327, personne ne pose le bit ACK.
 
-![ELM327 ATMA sans ACK](images/elm327-atma-sans-ack.png)
+![ELM327 ATMA sans ACK](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/elm327-atma-sans-ack.png)
 
 Le calculateur retransmet alors ses messages et ses compteurs d'erreur CAN peuvent monter. Cela explique beaucoup mieux les `RX ERROR` et le remplissage du buffer que l'hypothèse d'un CAN à mauvais débit.
 
@@ -177,7 +176,7 @@ bitrate 500000
 
 Mais la capture contenait seulement les trames envoyées localement :
 
-![Capture SocketCAN](images/terminal-socketcan.png)
+![Capture SocketCAN](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/terminal-socketcan.png)
 
 Le `v1.3a` reste donc mauvais pour l'objectif recherché ici : écouter proprement un seul ECU tout en maintenant un bus CAN actif et acquitté.
 
@@ -235,7 +234,7 @@ SerialNumber: A75OBPRN
 
 Mais son architecture est différente. HUD ECU Hacker documente les clones VAG K+CAN comme des adaptateurs constitués d'un **FTDI** et d'un **PIC18F25K80** capable de communiquer sur le bus CAN.[^hud]
 
-![Architecture VAG K+CAN](images/vag-kcan-architecture.png)
+![Architecture VAG K+CAN](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/vag-kcan-architecture.png)
 
 Ce PIC est ce qui rend l'interface intéressante : il possède un vrai contrôleur CAN et peut acquitter les trames reçues.
 
@@ -294,7 +293,7 @@ Plusieurs commandes du protocole FT232R vers PIC apparaissent directement dans l
 0xC0  SetBaud500
 ```
 
-![Commandes série du VAG K+CAN](images/vag-kcan-protocole-serie.png)
+![Commandes série du VAG K+CAN](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/hugo-abs-bosch-5z0907379a/images/vag-kcan-protocole-serie.png)
 
 Le format général est :
 

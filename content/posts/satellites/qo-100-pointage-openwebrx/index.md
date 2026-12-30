@@ -7,7 +7,7 @@ description: "Une aiguille, un repère et un son qui monte avec le signal. Voici
 summary: "Comment trouver le meilleur réglage de la parabole quand on a les deux mains occupées et que le récepteur est dans le shack ? J’ai ajouté un cadran sonore au projet d’AFC pour OpenWebRX+."
 tags: ["satellite", "QO-100", "OpenWebRX", "FT8", "parabole"]
 cover:
-  image: "cadran.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-pointage-openwebrx/cadran.png"
   alt: "Aiguille du cadran QO-100 en échelle fine"
   hiddenInSingle: true
 ---
@@ -18,7 +18,7 @@ Il suffit d’ouvrir une page sur le téléphone. Plus le signal des balises res
 
 ## Une aiguille et deux repères
 
-{{< figure src="pointage.png" width="350" alt="Cadran mobile QO-100 affichant 1,65 dB, une référence de 1,60 dB et un maximum de 1,85 dB" caption="Capture en réception réelle. Le triangle orange garde en mémoire le meilleur niveau depuis la prise de référence." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-pointage-openwebrx/pointage.png" width="350" alt="Cadran mobile QO-100 affichant 1,65 dB, une référence de 1,60 dB et un maximum de 1,85 dB" caption="Capture en réception réelle. Le triangle orange garde en mémoire le meilleur niveau depuis la prise de référence." >}}
 
 Sur cette capture, j’ai fixé la référence à **1,60 dB**. L’aiguille indique **1,65 dB**, soit **+0,05 dB**. Le triangle orange est resté à **1,85 dB**. Faut-il absolument retrouver cette valeur ?
 

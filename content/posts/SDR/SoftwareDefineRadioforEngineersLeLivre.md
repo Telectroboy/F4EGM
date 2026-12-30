@@ -4,7 +4,7 @@ draft = false
 title = "Software Define Radio for Engineers - Le Livre !"
 
 [cover]
-image = "/images/sdr-engineers.jpg"
+image = "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/images/sdr-engineers.jpg"
 alt = "Couverture de Software-Defined Radio for Engineers"
 +++
 

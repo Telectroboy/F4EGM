@@ -10,9 +10,8 @@ slug: "opengd77-dwaprsg-v2"
 ShowToc: true
 TocOpen: true
 cover:
-  image: "credits.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dwaprsg-v2/credits.png"
   alt: "Crédits OpenGD77 avec les fonctions Dual Watch et APRS Guard de F4EGM"
-  relative: true
 ---
 
 J'utilise un **TYT UV-390 GPS**, sous OpenGD77, notamment pour les réseaux de transpondeurs et de relais interconnectés. J'ai apporté deux modifications au firmware : **Dual Watch RX/TX**, pour écouter alternativement les fréquences de réception et d'émission d'un canal analogique, et **APRS Guard**, pour éviter qu'une balise APRS automatique coupe une réception en cours.
@@ -75,11 +74,11 @@ Une limite demeure : pendant que le poste émet son paquet APRS, il ne peut pas 
 
 Dans **Firmware Info**, la version combinée est identifiée par **`R20260131-DWAPRSG`**.
 
-![Écran Firmware Info : R20260131-DWAPRSG](version.png)
+![Écran Firmware Info : R20260131-DWAPRSG](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dwaprsg-v2/version.png)
 
 Dans les **Credits**, les mentions suivantes identifient les deux modifications : `F4EGM - Dual Watch` et `F4EGM - APRS Guard`.
 
-![Écran Credits : F4EGM Dual Watch et APRS Guard](credits.png)
+![Écran Credits : F4EGM Dual Watch et APRS Guard](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dwaprsg-v2/credits.png)
 
 La chaîne `DWAPRSG` remplace les anciennes références de développement (`DW8.1`, `RC2`) dans l'affichage utilisateur. Elle permet de distinguer le firmware combiné de la précédente version Dual Watch seule.
 

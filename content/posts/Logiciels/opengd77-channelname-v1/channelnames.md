@@ -13,7 +13,7 @@ tags:
   - "Firmware"
 showToc: true
 cover:
-  image: "/posts/logiciels/opengd77-channelname-v1/aprsfi.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-channelname-v1/aprsfi.png"
   alt: "Balise F4EGM-7 sur APRS.fi avec le nom du canal F5ZCE"
   hiddenInSingle: true
 ---
@@ -30,7 +30,7 @@ Cette modification, appelée **APRS Channel Name RC1**, a été **testée sur un
 
 ## Validation en émission : capture APRS.fi
 
-![Capture APRS.fi montrant la balise F4EGM-7 et le texte F5ZCE Bascule toff +000 TYT UV390GPS](/posts/logiciels/opengd77-channelname-v1/aprsfi.png)
+![Capture APRS.fi montrant la balise F4EGM-7 et le texte F5ZCE Bascule toff +000 TYT UV390GPS](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-channelname-v1/aprsfi.png)
 
 *Capture APRS.fi fournie après l'essai en émission sur TYT MD-UV390 GPS.*
 

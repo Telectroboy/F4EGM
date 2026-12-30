@@ -9,7 +9,7 @@
     #balun-calculators output { display: block; margin-top: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
   </style>
 
-  <form data-ros>
+  <form id="ros" data-ros>
     <h3>ROS sur un coax de 50 Ω</h3>
     <p>Entre l’impédance mesurée entre les deux bornes de la charge. Essaie 50 + j0 Ω, puis 50 + j25 Ω.</p>
     <div class="rf-fields">
@@ -19,7 +19,7 @@
     <output aria-live="polite"></output>
   </form>
 
-  <form data-choke>
+  <form id="chokes" data-choke>
     <h3>Chokes en série sur un banc 50 Ω</h3>
     <p>Prends R et X en mode commun, à la même fréquence pour les deux chokes. Mets le second à 0 + j0 Ω pour retirer son effet du modèle.</p>
     <div class="rf-fields">

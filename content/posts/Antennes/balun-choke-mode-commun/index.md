@@ -9,9 +9,8 @@ tags: ["HF", "Antennes", "Balun", "Mode commun", "ROS", "NanoVNA"]
 categories: ["Antennes"]
 ShowToc: true
 cover:
-  image: "courants-coax.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Antennes/balun-choke-mode-commun/courants-coax.png"
   alt: "Les trois courants RF représentés sur un coaxial en coupe longitudinale"
-  relative: true
   hiddenInSingle: true
 ---
 
@@ -23,7 +22,7 @@ Après un QSO sur le relais de la Croix Scaille, Geoffrey **F4FVI** et moi avons
 
 En HF, le courant du signal circule sur l’âme et son retour sur la **face intérieure** du blindage. Ces deux courants ont même amplitude et des sens opposés. La **face extérieure** peut porter un autre courant, qui emprunte un chemin de retour par le reste de l’installation et son environnement. Les flèches du schéma indiquent un sens à un instant donné, puisque les courants RF alternent. [G3TXQ — *Common-Mode Chokes*](https://gm3sek.com/wp-content/uploads/2019/01/G3TXQ-RC.pdf)
 
-![Coax vu en longueur. Le courant de l’âme part à droite, son retour sur la face intérieure de la tresse va à gauche et un courant de mode commun peut circuler sur la face extérieure.](courants-coax.png)
+![Coax vu en longueur. Le courant de l’âme part à droite, son retour sur la face intérieure de la tresse va à gauche et un courant de mode commun peut circuler sur la face extérieure.](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Antennes/balun-choke-mode-commun/courants-coax.png)
 
 Ce courant extérieur, dit **de mode commun**, peut faire rayonner le câble et transporter des parasites en réception. Il peut apparaître quand les deux brins se couplent différemment au sol, à un mât ou au coax qui descend. Les 50 Ω décrivent l’impédance **entre les deux bornes** de l’antenne. L’équilibre dépend aussi de la façon dont chacune de ces bornes se couple à son environnement. C’est la nuance à apporter à l’idée que « Z reste constant et U ou I s’ajuste ». [G3TXQ — *Basic Baluns*](https://www.karinya.net/g3txq/baluns/baluns.pdf)
 
@@ -42,7 +41,7 @@ Le rapport et le type de balun sont deux informations distinctes. Le Guanella 4:
 
 ### Trois montages rencontrés dans l’échange
 
-![Trois chaînes fonctionnelles. Un balun de courant au dipôle, un choke en ligne et un unun 49:1 associé à un choke pour une EFHW.](montages.png)
+![Trois chaînes fonctionnelles. Un balun de courant au dipôle, un choke en ligne et un unun 49:1 associé à un choke pour une EFHW.](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Antennes/balun-choke-mode-commun/montages.png)
 
 - **Pour mon dipôle**, la référence EAntenna WiMo `11369.1_1.5K` est donnée pour un balun de courant 1:1, avec une plage annoncée de 1,8 à 54 MHz. Cette plage inclut les bandes 60 m et 6 m. Pour connaître l’efficacité du choke à une fréquence donnée, il faut son impédance de mode commun à cette fréquence. [Fiche EAntenna chez WiMo](https://www.wimo.com/de/11369-1-1-5k)
 - **Sur le coax**, le choke de ligne peut limiter la HF qui atteint le shack. Il reste du câble entre l’antenne et le choke, d’où l’intérêt d’un essai au point d’alimentation quand on veut limiter le courant de gaine dès le départ. [G3TXQ — *Common-Mode Chokes*](https://gm3sek.com/wp-content/uploads/2019/01/G3TXQ-RC.pdf) · [Choke EAntenna à deux SO‑239](https://www.wimo.com/en/11369-choke)
@@ -52,13 +51,13 @@ Le rapport et le type de balun sont deux informations distinctes. Le Guanella 4:
 
 C’est aussi un montage publié sous le nom de **balun hybride**. En sortie d’une boîte d’accord, il peut améliorer l’équilibre des courants avec certaines charges de forte impédance. Andrew Roos (ZS1AN) décrit le circuit dans *QEX* et précise qu’un balun de tension 1:1 convient à cette topologie. Pour un dipôle proche de 50 Ω, je commencerais par un bon choke 1:1 au point d’alimentation et je regarderais ce qu’il reste comme courant de gaine. Dans le catalogue Chokit, les hybrides baluns présentés combinent un balun **de courant** et un choke. [Andrew Roos, ZS1AN — *A Better Antenna-Tuner Balun*](https://www.arrl.org/files/file/Technology/tis/info/pdf/QEX_Sep_2005_p29-34.pdf#page=4) · [Catalogue des hybrides F8AFC](https://f8afc.wordpress.com/hybrid-baluns-ununs/)
 
-{{< figure src="balun-maison.jpg" width="248" height="275" alt="Balun 1:1 de fabrication artisanale" caption="Exemple de balun 1:1 fait maison, photo de Ssd, domaine public." attr="Wikimedia Commons" attrlink="https://commons.wikimedia.org/wiki/File:Homemade_balun.jpg" >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Antennes/balun-choke-mode-commun/balun-maison.jpg" width="248" height="275" alt="Balun 1:1 de fabrication artisanale" caption="Exemple de balun 1:1 fait maison, photo de Ssd, domaine public." attr="Wikimedia Commons" attrlink="https://commons.wikimedia.org/wiki/File:Homemade_balun.jpg" >}}
 
 ## Air ou ferrite ? Ce qu’on mesure sur le banc
 
 Un choke en coax enroulé à l’air peut être efficace sur certaines fréquences. Son impédance est souvent surtout réactive hors du voisinage de sa résonance. Si cette réactance compense celle du trajet de mode commun, le courant peut même augmenter. Avec une ferrite et un bobinage choisis pour les bandes visées, on peut obtenir une impédance élevée et surtout résistive sur une plage plus large. Le critère est la **courbe de R et de X** en fonction de la fréquence, où R est la résistance et X la réactance. Une bobine à air se juge donc sur la fréquence visée, en HF comme en VHF ou UHF. [G3TXQ — mesures sur chokes à air et à ferrite](https://gm3sek.com/wp-content/uploads/2019/01/G3TXQ-RC.pdf)
 
-{{< figure src="ferrites.jpg" alt="Plusieurs tores et ferrites à clipser photographiés côte à côte" caption="Tores et ferrites à clipser, photo d’Elgull, redimensionnée." attr="Wikimedia Commons" attrlink="https://commons.wikimedia.org/wiki/File:Ferrite_cores_different_sizes.jpg" >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Antennes/balun-choke-mode-commun/ferrites.jpg" alt="Plusieurs tores et ferrites à clipser photographiés côte à côte" caption="Tores et ferrites à clipser, photo d’Elgull, redimensionnée." attr="Wikimedia Commons" attrlink="https://commons.wikimedia.org/wiki/File:Ferrite_cores_different_sizes.jpg" >}}
 
 [Licence de la photo, CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 

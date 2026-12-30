@@ -4,7 +4,7 @@ date: 2026-02-26
 draft: false
 tags: ["radioamateur", "WSJT-X", "FT8", "FT4", "FT2", "numérique", "weak-signal"]
 cover:
-  image: "/images/wsjtx-improved-310.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/images/wsjtx-improved-310.png"
   alt: "Fenêtre de WSJT-X Improved 3.1.0"
 ---
 

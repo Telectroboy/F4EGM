@@ -9,9 +9,8 @@ tags: ["Suzuki Samurai", "Lucas EPIC", "Renault F8Q", "F8T", "capteur PMH", "VAL
 ShowToc: true
 TocOpen: false
 cover:
-  image: "samurai-pont-artisanal-premiere-vue.jpg"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/samurai-pont-artisanal-premiere-vue.jpg"
   alt: "Suzuki Samurai de 2001 appartenant à mon père, photographié avec sa remorque sur un pont artisanal"
-  relative: true
   hiddenInSingle: true
 ---
 
@@ -33,11 +32,11 @@ J'ai conservé ici le déroulement du diagnostic, les références réellement p
 | Symptôme | Démarreur fonctionnel, pas de démarrage ; gazole présent à l'arrivée de pompe, pas de refoulement observé aux injecteurs |
 | Réparation | **Capteur PMH VALEO 254017**, **16 €**, quelques minutes |
 
-![Suzuki Samurai 1.9 D de mon père sur un pont artisanal en rondins](samurai-pont-artisanal-premiere-vue.jpg)
+![Suzuki Samurai 1.9 D de mon père sur un pont artisanal en rondins](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/samurai-pont-artisanal-premiere-vue.jpg)
 
 *Le Samurai de mon père, avec sa remorque, sur un pont artisanal en rondins. Photo personnelle.*
 
-![Deuxième photographie du Suzuki Samurai et de sa remorque sur le pont](samurai-pont-artisanal-vue-generale.jpg)
+![Deuxième photographie du Suzuki Samurai et de sa remorque sur le pont](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/samurai-pont-artisanal-vue-generale.jpg)
 
 *Une vue plus générale du même pont. Photo personnelle.*
 
@@ -49,7 +48,7 @@ J'ai conservé ici le déroulement du diagnostic, les références réellement p
 
 ### La référence relevée sur la pompe
 
-![Plaque Lucas EPIC R8640A111B du Samurai](pompe-lucas-epic-r8640a111b.jpg)
+![Plaque Lucas EPIC R8640A111B du Samurai](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/pompe-lucas-epic-r8640a111b.jpg)
 
 *Plaque de la pompe réellement montée, Lucas **R8640A111B**, EPIC **H11.027**. La photographie a été réorientée pour permettre la lecture.*
 
@@ -57,7 +56,7 @@ La Lucas EPIC est une **pompe distributrice entraînée mécaniquement par la di
 
 ### Le capteur de position du rotor que j'avais démonté
 
-![Photographie du capteur de rotor Lucas 9160-114A](capteur-rotor-epic-9160-114a.jpg)
+![Photographie du capteur de rotor Lucas 9160-114A](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/capteur-rotor-epic-9160-114a.jpg)
 
 *Photo personnelle : référence **9160-114A** du capteur de position du rotor, monté entre les sorties haute pression de la pompe. [Fiche de la pièce chez Liron](https://www.liron.fr/capteur-rotor-lucas-epic-iii-9160-114a-rp-c2x40472778).*
 
@@ -122,13 +121,13 @@ Ces références sont données **pour documenter** les possibilités de réparat
 
 Le PMH est installé à la jonction moteur-boîte, en regard du **volant moteur**. Il fournit au calculateur les informations de vitesse et de position du vilebrequin.
 
-![Photo du capteur PMH VALEO 254017 neuf monté sur le moteur du Samurai](pmh-nouveau-detail.jpg)
+![Photo du capteur PMH VALEO 254017 neuf monté sur le moteur du Samurai](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/pmh-nouveau-detail.jpg)
 
 *La pièce noire au centre est le **VALEO 254017 neuf**, monté à proximité du volant moteur. Photo personnelle recadrée.*
 
-[Voir aussi le plan large de la zone du capteur PMH](pmh-nouveau-vue-ensemble.jpg).
+[Voir aussi le plan large de la zone du capteur PMH](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/pmh-nouveau-vue-ensemble.jpg).
 
-![Chaîne de fonctionnement entre capteur de régime, calculateur et pompe EPIC](chaine-pmh-injection.png)
+![Chaîne de fonctionnement entre capteur de régime, calculateur et pompe EPIC](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/chaine-pmh-injection.png)
 
 *Schéma fonctionnel explicatif. Ce n'est pas le plan de câblage Suzuki.*
 
@@ -140,7 +139,7 @@ Le PMH est installé à la jonction moteur-boîte, en regard du **volant moteur*
 | **Nouveau VALEO 254017** | **Environ 700 Ω** |
 | **Fiche commerciale VALEO 254017** | **700 Ω nominal** |
 
-![Comparaison des résistances mesurées sur les deux capteurs](comparatif-mesures-pmh.png)
+![Comparaison des résistances mesurées sur les deux capteurs](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/comparatif-mesures-pmh.png)
 
 Le vieux PMH était **très sale**, mais sans trace visible de rupture. Une valeur de plusieurs mégohms, comparée à la valeur nominale du neuf, est compatible avec une **coupure électrique du bobinage ou de sa connexion**. L'ohmmètre ne permet pas de situer exactement cette coupure.
 
@@ -152,13 +151,13 @@ Le vieux PMH était **très sale**, mais sans trace visible de rupture. Une vale
 
 *Photo commerciale : [VALEO 254017, Piècesauto24](https://www.piecesauto24.com/valeo/9386186). Capteur inductif, deux broches, sans câble intégré, résistance nominale annoncée **700 Ω**. La photo catalogue reste hébergée chez le fournisseur.*
 
-![Fiche résumée du capteur de vilebrequin VALEO 254017](fiche-valeo-254017.png)
+![Fiche résumée du capteur de vilebrequin VALEO 254017](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/fiche-valeo-254017.png)
 
 *Fiche graphique réalisée pour l'article ; elle ne remplace pas les données constructeur. Ne pas appliquer 12 V aux deux bornes de ce capteur inductif passif.*
 
 La [note Renault NT 3163A, janvier 1999, F8Q 622 avec Lucas EPIC](https://pdfcoffee.com/3163a-particularites-moteur-f8q-622-pdf-free.html) donne pour **son application** un capteur de régime d'environ **650 Ω** (page 13-2). Ce chiffre ne contredit pas les **700 Ω** indiqués pour la référence VALEO achetée. Il faut comparer une mesure à la **bonne référence de capteur**, pas appliquer une valeur unique à toutes les variantes.
 
-![Synthèse de la note Renault NT 3163A et de la fiche VALEO](synthese-documentation-f8q-valeo.png)
+![Synthèse de la note Renault NT 3163A et de la fiche VALEO](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/synthese-documentation-f8q-valeo.png)
 
 *Synthèse originale des informations documentaires Renault et VALEO, distinctes des mesures personnelles.*
 
@@ -178,7 +177,7 @@ Pour une panne comparable, je commencerais désormais par contrôler le PMH avan
 
 Le moteur tourne à nouveau, mais **j'ai constaté de l'huile dans le circuit de refroidissement**. Le diagnostic n'est pas encore effectué. Deux origines sont à examiner en priorité : **l'échangeur eau/huile, s'il est présent sur cette configuration**, et une **communication anormale entre les circuits à travers le joint de culasse, la culasse ou le bloc**. La présence d'huile dans le vase ne suffit pas à choisir entre ces causes. Dans un échangeur percé, **la pression d'huile en fonctionnement peut pousser l'huile dans le LDR** ; cela explique pourquoi on peut trouver de l'huile dans l'eau sans retrouver aussitôt de l'eau dans l'huile. **Ce sens de migration n'est pas une preuve**, car d'autres fuites internes sont possibles.
 
-![Organigramme de diagnostic de l'huile dans le liquide de refroidissement](diagnostic-huile-ldr.png)
+![Organigramme de diagnostic de l'huile dans le liquide de refroidissement](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Mecanique/suzuki-samurai-19d-panne-pmh/diagnostic-huile-ldr.png)
 
 *Ordre de recherche envisagé, non procédure constructeur et sans résultat encore acquis sur le Samurai.*
 

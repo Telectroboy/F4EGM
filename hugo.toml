@@ -3,9 +3,13 @@ baseURL = "https://www.f4egm.ovh/"
 locale = "fr-FR"
 title = "Radio&Tech - F4EGM"
 theme = "PaperMod"
+enableGitInfo = true
+[frontmatter]
+  lastmod = ["lastmod", ":git", "date"]
 icon = "/images/papermod_header_logo_f4egm.png"
 
 [params]
+  mainSections = ["posts"]
   ShowPageNums = true
   ShowToc = false
   TocOpen = false
@@ -39,12 +43,12 @@ icon = "/images/papermod_header_logo_f4egm.png"
     weight = 20
 
   [[menu.main]]
-    name = "Electronique"
+    name = "Électronique"
     url = "/posts/electronique/"
     weight = 30
 
   [[menu.main]]
-    name = "Mecanique"
+    name = "Mécanique"
     url = "/posts/mecanique/"
     weight = 40
 
@@ -55,17 +59,17 @@ icon = "/images/papermod_header_logo_f4egm.png"
 
   [[menu.main]]
     name = "BlaBla"
-    url = "/posts/BlaBla/"
+    url = "/posts/blabla/"
     weight = 60
 
   [[menu.main]]
     name = "Domotique"
-    url = "/posts/Domotique/"
+    url = "/posts/domotique/"
     weight = 70
 	
   [[menu.main]]
-    name = "Technique Propag Calculs"
-    url = "/posts/TechPropagCalc/"
+    name = "Propagation"
+    url = "/posts/techpropagcalc/"
     weight = 80
 
   [[menu.main]]
@@ -75,7 +79,7 @@ icon = "/images/papermod_header_logo_f4egm.png"
 		
   [[menu.main]]
     name = "Associations"
-    url = "/posts/Associations/"
+    url = "/posts/associations/"
     weight = 100
 
 [markup]
@@ -93,3 +97,18 @@ icon = "/images/papermod_header_logo_f4egm.png"
           block = [['$$','$$'], ['\\[','\\]']]
           inline = [['$','$'], ['\\(','\\)']]
 	
+
+[related]
+  threshold = 15
+  includeNewer = true
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 60
+[params.fuseOpts]
+  ignoreLocation = true
+  threshold = 0.24
+  keys = ["title", "content", "summary"]

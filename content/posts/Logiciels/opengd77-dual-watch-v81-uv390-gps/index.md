@@ -10,9 +10,8 @@ tags: ["OpenGD77", "TYT UV-390 GPS", "MD-UV390", "firmware", "Dual Watch", "VHF"
 ShowToc: true
 TocOpen: true
 cover:
-  image: "images/quick-menu-dualwatch.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/quick-menu-dualwatch.png"
   alt: "Menu RX/TX Watch sur le TYT UV-390 GPS de F4EGM"
-  relative: true
   caption: "Capture du TYT UV-390 GPS sous OpenGD77 V8.1."
 ---
 
@@ -58,21 +57,21 @@ La fonction est réservée aux mémoires analogiques compatibles, avec fréquenc
 
 Sur une mémoire analogique admissible, ouvrir le **Quick Menu**, puis sélectionner **RX/TX watch** et choisir **On** ou **Off**.
 
-![Quick Menu, RX/TX watch activé](images/quick-menu-dualwatch.png)
+![Quick Menu, RX/TX watch activé](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/quick-menu-dualwatch.png)
 
 La version V7 a introduit l'enregistrement du choix **pour chaque mémoire**, et non dans un paramètre global. Je peux activer la fonction sur F5ZCE, la désactiver ailleurs, puis revenir sur la première mémoire. Le réglage reste également présent après redémarrage : je l'ai vérifié sur plusieurs canaux.
 
 ### Les trois indications à l'écran
 
-![Dual Watch actif, recherche entre les deux fréquences](images/dual-watch-recherche.png)
+![Dual Watch actif, recherche entre les deux fréquences](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/dual-watch-recherche.png)
 
 **`DW`** : option active, recherche en cours, aucune réception verrouillée.
 
-![Signal reçu sur la fréquence RX programmée](images/dual-watch-rx.png)
+![Signal reçu sur la fréquence RX programmée](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/dual-watch-rx.png)
 
 **`DW:R`** : réception verrouillée sur la **fréquence RX** du canal.
 
-![Signal reçu sur la fréquence TX, utilisée ici uniquement en réception](images/dual-watch-tx.png)
+![Signal reçu sur la fréquence TX, utilisée ici uniquement en réception](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/dual-watch-tx.png)
 
 **`DW:T`** : réception verrouillée sur la **fréquence TX**, utilisée à cet instant comme seconde voie d'écoute. Le poste n'est pas en émission.
 
@@ -82,9 +81,9 @@ La V8 a agrandi cet indicateur en police **8 × 16 pixels**, positionné au-dess
 
 La V8.1 identifie cette variante sur l'écran d'informations du firmware avec la mention **`R20260131-DW8.1`**. Elle ajoute **`F4EGM (RX/TX Watch)`** aux contributeurs sans retirer les crédits présents dans le firmware de départ.
 
-![Informations du firmware V8.1 sur le poste testé](images/version-v81.png)
+![Informations du firmware V8.1 sur le poste testé](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/version-v81.png)
 
-![Crédits OpenGD77 avec F4EGM](images/credits-f4egm.png)
+![Crédits OpenGD77 avec F4EGM](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Logiciels/opengd77-dual-watch-v81-uv390-gps/images/credits-f4egm.png)
 
 Les six captures précédentes sont issues du **vrai poste**, sous OpenGD77 V8.1. Le matériel utilisé est un **TYT UV-390 GPS**, et non un modèle UV-390 Plus 10 W. Le fichier à flasher porte toutefois le préfixe `MDUV380`, qui correspond à la cible de compilation utilisée pour cette famille.
 

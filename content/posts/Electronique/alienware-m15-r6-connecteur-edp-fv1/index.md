@@ -8,7 +8,7 @@ tags: ["Alienware", "Dell", "réparation", "eDP", "LCD", "rétroéclairage", "mi
 showToc: true
 TocOpen: true
 cover:
-  image: "photos/01-connecteur-edp-brule.webp"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/01-connecteur-edp-brule.webp"
   alt: "Gros plan sur le connecteur eDP brûlé de l'Alienware m15 R6"
   hiddenInSingle: true
 ---
@@ -25,7 +25,7 @@ La dalle LCD montée sur cet exemplaire porte la référence **B156HAN12.1**.
 
 La carte photographiée présente le début de marquage **LA-K45**. Deux schémas Compal, **LA-K452P** et **LA-K455P**, comportent les mêmes repères dans cette zone : `JEDP1`, `FV1`, `QV4`, `QV5`, `QV6`, `DV7` et `DV8`. Ils sont utiles au diagnostic, mais la photographie ne montre pas assez du marquage pour trancher entre les versions. Je ne prétends donc pas avoir identifié le suffixe exact de la carte.
 
-{{< figure src="photos/06-nouveau-connecteur-fv1.webp" caption="Zone eDP de la carte mère. Le connecteur JEDP1 est en place ; la sérigraphie FV1 et les composants QV4, QV5, QV6, DV7 et DV8 sont visibles à proximité." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/06-nouveau-connecteur-fv1.webp" caption="Zone eDP de la carte mère. Le connecteur JEDP1 est en place ; la sérigraphie FV1 et les composants QV4, QV5, QV6, DV7 et DV8 sont visibles à proximité." >}}
 
 ## Dépose de la dalle LCD sans la casser
 
@@ -37,9 +37,9 @@ La dalle est fixée au fond en aluminium du capot par un **adhésif double-face 
 
 C'est la partie du connecteur correspondant à l'alimentation du rétroéclairage qui a subi les dommages les plus visibles. Le plastique est carbonisé, les contacts sont déformés et l'extrémité du câble est également brûlée. Dans cet état, il n'était pas question de rebrancher la nappe d'origine.
 
-{{< figure src="photos/01-connecteur-edp-brule.webp" caption="Le connecteur eDP d'origine présente une zone carbonisée concentrée à une extrémité." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/01-connecteur-edp-brule.webp" caption="Le connecteur eDP d'origine présente une zone carbonisée concentrée à une extrémité." >}}
 
-{{< figure src="photos/08-connecteur-original-depose.webp" caption="Le connecteur dessoudé. L'endommagement de son extrémité reste visible hors de la carte." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/08-connecteur-original-depose.webp" caption="Le connecteur dessoudé. L'endommagement de son extrémité reste visible hors de la carte." >}}
 
 Une résistance de contact anormalement élevée peut provoquer un échauffement local sous courant : la puissance dissipée suit la relation `P = I² × R`. Un mauvais contact, une insertion imparfaite ou une dégradation mécanique peuvent contribuer à cette situation. **Il s'agit d'hypothèses, et non de la cause démontrée sur ce PC.** Les photos permettent de constater la carbonisation, pas d'en reconstituer l'origine avec certitude.
 
@@ -51,17 +51,17 @@ Le connecteur monté en remplacement est un **I-PEX 20455-040E-76**, appartenant
 
 La dépose s'est faite en travaillant sur la carte mère, avec contrôle visuel sous microscope. Les pastilles et les pistes ont été inspectées avant de placer le nouveau connecteur. Sur les agrandissements, plusieurs zones de cuivre et de brasure sont visibles ; les photos seules ne suffisent pas à déterminer si une piste a été refaite ou si elle a seulement été nettoyée.
 
-{{< figure src="photos/03-empreinte-connecteur-apres-depose.webp" caption="Empreinte du connecteur eDP sur le circuit imprimé après sa dépose." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/03-empreinte-connecteur-apres-depose.webp" caption="Empreinte du connecteur eDP sur le circuit imprimé après sa dépose." >}}
 
-{{< figure src="photos/05-pastilles-pistes-microscopie.webp" caption="Vue rapprochée des pastilles et de leur raccordement aux pistes. Une inspection minutieuse est nécessaire avant de souder le remplaçant." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/05-pastilles-pistes-microscopie.webp" caption="Vue rapprochée des pastilles et de leur raccordement aux pistes. Une inspection minutieuse est nécessaire avant de souder le remplaçant." >}}
 
-{{< figure src="photos/02-microscope-brasure.webp" caption="Intervention sur le connecteur sous microscope, avec un outil de brasage sur la zone de travail." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/02-microscope-brasure.webp" caption="Intervention sur le connecteur sous microscope, avec un outil de brasage sur la zone de travail." >}}
 
-{{< figure src="photos/07-microscope-controle-soudures.webp" caption="Autre vue de la zone des contacts sous grossissement, pendant la remise en état." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/07-microscope-controle-soudures.webp" caption="Autre vue de la zone des contacts sous grossissement, pendant la remise en état." >}}
 
 Le connecteur neuf est ensuite aligné puis ressoudé. Sur une telle implantation, la simple apparence d'une rangée de contacts ne suffit pas : il faut contrôler les ponts de soudure, la tenue des ancrages et, lorsque c'est accessible, la continuité des lignes concernées.
 
-{{< figure src="photos/04-nouveau-connecteur-vue-rapprochee.webp" caption="Nouveau connecteur 40 contacts mis en place et présenté sur la carte avant brasage." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/04-nouveau-connecteur-vue-rapprochee.webp" caption="Nouveau connecteur 40 contacts mis en place et présenté sur la carte avant brasage." >}}
 
 ## Pourquoi le fusible FV1 bloquait encore l'affichage
 
@@ -91,7 +91,7 @@ Le câble commandé sur [cette annonce eBay pour Alienware m15 R5/R6](https://ww
 - `DC02C00VY00 REV:1.0(A00)` ;
 - `HIGH-TEK (KT590)`.
 
-{{< figure src="photos/09-cable-remplacement-reference.webp" caption="Étiquette de la nappe neuve indiquant notamment GDP50, 240/360 Hz et DC02C00VY00." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/09-cable-remplacement-reference.webp" caption="Étiquette de la nappe neuve indiquant notamment GDP50, 240/360 Hz et DC02C00VY00." >}}
 
 Il existe une **discordance entre l'intitulé actuel de l'annonce et la pièce photographiée** : l'annonce présente un câble *FHD 165 Hz 0620N2* (MPN `DC02C00S800`), tandis que le câble reçu porte `DC02C00VY00` et la mention 240/360 Hz. Dans le cas de cette réparation, l'ensemble a permis de retrouver une image. Cela **ne prouve pas** la compatibilité de toutes les nappes 40 contacts entre les variantes de dalles, ni le fonctionnement de chaque mode de rafraîchissement. En cas de commande, je recommande de comparer les inscriptions et la dalle exacte, pas seulement le nombre de contacts.
 
@@ -99,15 +99,15 @@ Il existe une **discordance entre l'intitulé actuel de l'annonce et la pièce p
 
 Après le remplacement du connecteur, du câble et du fusible, la nouvelle nappe a été raccordée au port eDP. La photographie ci-dessous montre bien le connecteur ressoudé, son cadre métallique et le câble verrouillé en place.
 
-{{< figure src="photos/11-connecteur-resoude-cable-monte.webp" caption="Connecteur remplacé et ressoudé, avec la nouvelle nappe eDP branchée." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/11-connecteur-resoude-cable-monte.webp" caption="Connecteur remplacé et ressoudé, avec la nouvelle nappe eDP branchée." >}}
 
-{{< figure src="photos/12-retroeclairage-retabli.webp" caption="Premier résultat : la dalle n'est plus noire. Son rétroéclairage est visiblement actif." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/12-retroeclairage-retabli.webp" caption="Premier résultat : la dalle n'est plus noire. Son rétroéclairage est visiblement actif." >}}
 
 J'ai ensuite réinstallé le firmware interne (BIOS). La machine a affiché l'écran de progression Alienware, puis l'interface de connexion Windows. La photo de la mise à jour ne permet toutefois pas de déduire que le BIOS était la cause initiale du défaut d'affichage : les dommages physiques sur le connecteur, la nappe et le fusible étaient, eux, constatés.
 
-{{< figure src="photos/10-mise-a-jour-firmware.webp" caption="L'écran interne affiche la progression de la mise à jour du BIOS Alienware." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/10-mise-a-jour-firmware.webp" caption="L'écran interne affiche la progression de la mise à jour du BIOS Alienware." >}}
 
-{{< figure src="photos/13-demarrage-windows.webp" caption="Contrôle final : Windows s'affiche sur l'écran interne. L'identité du compte a été masquée sur la photo destinée au site." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/Electronique/alienware-m15-r6-connecteur-edp-fv1/photos/13-demarrage-windows.webp" caption="Contrôle final : Windows s'affiche sur l'écran interne. L'identité du compte a été masquée sur la photo destinée au site." >}}
 
 ## Bilan de la réparation
 

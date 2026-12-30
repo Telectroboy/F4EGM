@@ -1,0 +1,8 @@
+{{ $pool := where site.RegularPages "Type" "posts" }}
+{{ $picks := union ($pool.Related .) (where .CurrentSection.RegularPages "Type" "posts") }}
+{{ $picks = first 3 (complement (slice .) $picks) }}
+{{ if not $picks }}{{ $picks = slice (site.GetPage "/ma-station") (site.GetPage "/calculateurs") }}{{ end }}
+{{ with $picks }}<aside class="related" aria-label="Articles similaires"><h2 class="section-title">Sur le même sujet</h2>
+<div class="relgrid">{{ range . }}<a href="{{ .RelPermalink }}">
+{{ with .Params.cover.image }}<img src="{{ . | absURL }}" loading="lazy" alt="">{{end}}
+<span>{{ .Title }}</span></a>{{end}}</div></aside>{{end}}

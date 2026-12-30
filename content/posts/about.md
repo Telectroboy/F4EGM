@@ -1,12 +1,19 @@
 +++
+type = "service"
+hiddenInRss = true
+hideMeta = true
+ShowPostNavLinks = false
+disableShare = true
 date = '2026-02-09T15:26:50+01:00'
 draft = false
-title = 'About'
+title = 'F4EGM · Station and biography'
 
 [cover]
 image = "/images/papermod_header_logo_f4egm.png"
 alt = "F4EGM Radio et Tech"
 +++
+> This page is an earlier snapshot of the station. [See the current equipment list in French](/ma-station/) or [visit QRZ](https://www.qrz.com/db/F4EGM).
+
 ## F4EGM – Radio Amateur Station
 
 Mostly active in **mobile**.

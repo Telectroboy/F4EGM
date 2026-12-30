@@ -7,7 +7,7 @@ description: "Comment stabiliser la réception FT8 sur QO-100 avec une clé RTL-
 summary: "Sur les mêmes onze cycles FT8, j’ai obtenu 15 décodages en accord fixe et 91 avec le suivi des balises. Voici comment fonctionne la correction et comment je l’ai mesurée."
 tags: ["QO-100", "FT8", "OpenWebRX", "RTL-SDR", "AFC", "satellite"]
 cover:
-  image: "avant-apres.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-afc-ft8/avant-apres.png"
   alt: "La même émission FT8 en accord fixe et avec la correction par balises"
   hiddenInSingle: true
 ---
@@ -18,7 +18,7 @@ J’ai donné au décodeur deux versions du **même enregistrement**. Sur les on
 
 ## Où sont passés les 21,7 Hz ?
 
-![Spectrogrammes de l’appel CQ d’OK1FAV. Les trois motifs de synchronisation encadrés montent en fréquence dans le premier tracé et restent presque alignés dans le second.](avant-apres.png)
+![Spectrogrammes de l’appel CQ d’OK1FAV. Les trois motifs de synchronisation encadrés montent en fréquence dans le premier tracé et restent presque alignés dans le second.](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-afc-ft8/avant-apres.png)
 
 *QO-100 le 19 décembre 2026 à 14 h 15 min 45 s UTC. Le temps se lit de gauche à droite et la fréquence audio de bas en haut. Les deux tracés utilisent les mêmes échelles.*
 
@@ -79,11 +79,11 @@ Toutes les demi-secondes, le programme cherche au moins trois des quatre raies p
 
 ### Lire ou masquer l’indicateur
 
-{{< figure src="bouton-afc.png" width="278" alt="Bouton AFC à droite du sélecteur SAT QO-100 dans le panneau du récepteur" caption="Un clic sur AFC à droite du profil affiche ou masque l’encart. La croix le ferme aussi." >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-afc-ft8/bouton-afc.png" width="278" alt="Bouton AFC à droite du sélecteur SAT QO-100 dans le panneau du récepteur" caption="Un clic sur AFC à droite du profil affiche ou masque l’encart. La croix le ferme aussi." >}}
 
 Le navigateur mémorise le choix d’affichage quand le stockage local est disponible. Je peux ainsi libérer toute la cascade sur le téléphone et garder les mesures visibles sur le PC. **La correction reste active** pour tous les auditeurs.
 
-{{< figure src="rechauffement.png" width="440" alt="AFC verrouillée pendant le réchauffement estimé, avec la pente sur cinq secondes et le compteur de stabilité" >}}
+{{< figure src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/posts/satellites/qo-100-afc-ft8/rechauffement.png" width="440" alt="AFC verrouillée pendant le réchauffement estimé, avec la pente sur cinq secondes et le compteur de stabilité" >}}
 
 Sur cette capture, l’AFC est déjà verrouillée. Le résidu vaut −0,01 Hz alors que la dérive varie encore de −8,79 Hz par seconde en moyenne sur cinq secondes. Le compteur reste donc à zéro, même si le signal corrigé est bien calé.
 

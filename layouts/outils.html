@@ -1,0 +1,8 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+<div class="tools-grid">{{ range $i, $t := .Params.tools }}
+<section><div class="rubric">{{ if lt $i 3 }}Antennes{{else}}Mesures RF{{end}} · 0{{ add $i 1 }}</div>
+<h2>{{ .name }}</h2><p>{{ .detail }}</p>
+<div><a class="lookup" href="{{ .path }}">Calculer →</a><a href="/posts/antennes/{{ .guide }}/">Lire le guide</a></div>
+</section>{{ end }}</div>
+{{ end }}

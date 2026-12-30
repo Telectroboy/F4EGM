@@ -1,0 +1,29 @@
+name: Vérification des liens et images
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 5 * * 1"
+  push:
+    branches: [master]
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          submodules: true
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.173.2"
+          extended: true
+      - run: hugo --minify
+      - name: Pages, ancres et images du dépôt
+        run: python3 scripts/check_links.py
+      - name: Sites externes
+        if: always() && github.event_name != 'push'
+        run: python3 scripts/check_links.py --external
