@@ -6,7 +6,9 @@ author: "F4EGM"
 tags: ["ios", "kiwisdr", "openwebrx", "websdr", "rtl-sdr", "adrasec", "echo"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/7034a6bd-1b71-469b-a4e6-f89b48896137"
+  image: "https://www.rtl-sdr.com/wp-content/uploads/2026/01/echo_ios_app.png"
+  alt: "Écrans de l’application Echo sur iOS"
+  caption: "[Captures d’écran publiées par RTL-SDR.com](https://www.rtl-sdr.com/echo-a-native-ios-client-for-kiwisdr-openwebrx/)"
 ---
 
 # Echo : le récepteur radio universel pour iOS
@@ -60,8 +62,6 @@ Le tout avec une interface optimisée tactile.
 
 ## Vue principale
 
-![Interface Echo](https://www.rtl-sdr.com/wp-content/uploads/2026/01/echo_ios_app.png)
-
 L’interface combine :
 
 - Waterfall temps réel
@@ -75,8 +75,6 @@ Le moteur audio repose sur le client web officiel des serveurs (Kiwi/OpenWebRX/e
 ---
 
 ## Carte mondiale intégrée
-
-![Carte Echo](https://private-user-images.githubusercontent.com/254171883/543474183-d80ed25f-76d6-45ba-9869-c0db3cb7646e.PNG)
 
 Grâce à l’intégration **MapKit native**, il est possible de :
 

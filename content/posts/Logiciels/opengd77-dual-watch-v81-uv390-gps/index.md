@@ -35,7 +35,7 @@ En fonctionnement habituel, le poste reste à l'écoute de 432,5375 MHz. Avec le
 
 ## Fonctionnement du Dual Watch
 
-![Schéma du fonctionnement de la veille RX/TX](images/principe-dual-watch.png)
+![Schéma du fonctionnement de la veille RX/TX](images/schema-dualwatch-technique.svg)
 
 La machine d'états ajoute une alternance entre les deux fréquences stockées dans la mémoire. **Aucune des deux fréquences du codeplug n'est remplacée** par cette opération : la fréquence TX est temporairement utilisée comme seconde fréquence d'écoute.
 
@@ -52,7 +52,7 @@ Le décodage CTCSS/DCS configuré côté RX reste appliqué pendant l'écoute de
 
 La fonction est réservée aux mémoires analogiques compatibles, avec fréquences RX et TX différentes. Les fonctions de balayage et les modes incompatibles gardent leur logique habituelle. Le début d'une transmission peut être perdu lorsque le récepteur se trouve temporairement sur l'autre fréquence : c'est une limite de cette solution à une seule chaîne RF.
 
-Une représentation plus technique est également disponible au format [SVG](images/schema-dualwatch-technique.svg).
+[Agrandir le schéma au format SVG](images/schema-dualwatch-technique.svg).
 
 ## Activation dans le Quick Menu
 

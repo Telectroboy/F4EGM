@@ -4,7 +4,9 @@ draft: false
 title: "NOOELEC Ham It Up + pour upconverter + 125MHz pour améliorer la réception de la bande HF!"
 
 cover:
-  image: "https://github.com/user-attachments/assets/232c5588-596f-4193-8e56-79835c4063cd"
+  image: "https://www.passion-radio.com/6064-thickbox_default/hamitupv2.jpg"
+  alt: "Convertisseur Nooelec Ham It Up"
+  caption: "Photo de présentation du Ham It Up de Nooelec publiée par [Passion Radio](https://www.passion-radio.com/6064-thickbox_default/hamitupv2.jpg)."
 ---
 
 ## HackRF et réception HF : pourquoi l’upconverter change tout
@@ -68,11 +70,7 @@ Et c’est précisément là que son intérêt devient évident.
 
 L’idée est simple : déplacer la HF vers une zone de fréquence où le HackRF se comporte beaucoup mieux.
 
-Voici l’outil utilisé :
-
-![Ham It Up Plus](https://www.passion-radio.com/6064-thickbox_default/hamitupv2.jpg)
-
-Il s’agit du **Ham It Up Plus** de Nooelec.
+J’utilise le **Ham It Up Plus** de Nooelec.
 
 Son rôle est de transposer toute la bande HF vers une fréquence plus élevée, ici autour de **125 MHz**.
 

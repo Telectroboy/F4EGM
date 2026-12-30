@@ -6,7 +6,8 @@ author: "F4EGM"
 tags: ["f4kjp", "radioclub", "coupe du ref", "contest", "hf", "telephonie", "championnat de france"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/9d624e68-a327-40e4-a049-350525488692"
+  image: "https://github.com/user-attachments/assets/ca5a66e2-2242-4ebe-9bca-6f83cd819949"
+  alt: "Photo de groupe du radio-club F4KJP"
 ---
 
 # F4KJP en Coupe du REF 2026  

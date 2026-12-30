@@ -5,7 +5,8 @@ draft: false
 tags: ["radioamateur", "F4KJP", "Coupe du REF", "HF", "80m", "40m", "contest"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/c4c8cff6-9cf1-4d88-92ce-ca06ed1c5c53"
+  image: "https://github.com/user-attachments/assets/f28f94ef-7ede-4dd3-9c84-6337fd8c6142"
+  alt: "Station du radio-club F4KJP"
 ---
 
 ## Participation de F4KJP à la Coupe du REF Phonie HF – 21 & 22 février 2026

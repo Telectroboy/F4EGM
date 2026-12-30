@@ -6,7 +6,8 @@ author: "F4EGM"
 tags: ["emi", "rfi", "cem", "shielding", "rf", "anytone", "d578uv", "blindage", "radioamateur"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/da532fa9-7f34-4f47-8bc2-282db5fad018"
+  image: "https://github.com/user-attachments/assets/ed226fd9-c7b0-412a-8221-ba55e0f8a1fc"
+  alt: "Montage d’essai du blindage sur le banc de mesure"
 ---
 
 # Améliorer le blindage interne de nos postes : EMI, RFI et gain réel en sensibilité

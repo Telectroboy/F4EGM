@@ -6,7 +6,9 @@ author: "F4EGM"
 tags: ["rtl-sdr", "gnu-radio", "rf", "scanner", "airspy", "hackrf", "radioamateur"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/0a663ac7-554d-47f3-940b-e5edb5e6b688"
+  image: "https://khanfar-spectrum-analyzer.web.app/images/n1.webp"
+  alt: "Interface d’Analog Radio Hunter"
+  caption: "[Capture d’écran de M. Khanfar](https://khanfar-spectrum-analyzer.web.app/5.html)"
 ---
 
 # Analog Radio Hunter : un scanner RF nouvelle génération
@@ -49,10 +51,6 @@ L’application propose :
 - Lecture fréquence sous curseur
 - Suivi automatique du pic (Peak-follow)
 
-Capture d’écran officielle :
-
-![Analog Radio Hunter GUI](https://khanfar-spectrum-analyzer.web.app/images/n1.webp)
-
 L’interface repose sur **Fosphor**, connu pour ses visualisations GPU ultra fluides.
 
 ---
@@ -67,9 +65,7 @@ Le logiciel supporte actuellement :
 
 Détection automatique au démarrage et changement de périphérique possible depuis l’interface.
 
-Exemple de matériel compatible :
-
-![RTL-SDR V4](https://www.rtl-sdr.com/wp-content/uploads/2023/05/RTLSDRBlog_V4_front.jpg)
+[Présentation du RTL-SDR Blog V4 par son fabricant](https://www.rtl-sdr.com/rtl-sdr-blog-v4-dongle-initial-release/)
 
 Une simple clé RTL-SDR V4 suffit pour exploiter la majorité des fonctionnalités.
 

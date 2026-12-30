@@ -6,9 +6,9 @@ author: "F4EGM"
 tags: ["usdr", "xsdr", "waveletlab", "lms7002m", "ad9363", "gnuradio", "mimo", "rf"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/957f49e7-be52-484f-abaa-49b19e561143"
-  alt: "xSDR M.2 Software Defined Radio"
-  caption: "Wavelet Lab xSDR – SDR au format M.2"
+  image: "/images/xsdr-front.png"
+  alt: "Face avant du module xSDR au format M.2"
+  caption: "Module xSDR · [Wavelet Lab](https://github.com/wavelet-lab/docs/blob/main/source/_static/xsdr-front.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
 ---
 
 # xSDR : la campagne de financement est lancée
@@ -40,14 +40,11 @@ Caractéristiques principales :
 - FPGA intégré mis à jour
 - Plateforme web wsdr.io pour applications RF en navigateur
 
-Illustration du module :
+![Repérage des connecteurs sur une carte xSDR](/images/hw_xsdr.png)
 
-![xSDR Module](https://www.crowdsupply.com/img/26b0/9b99dfa3-5409-44dc-b470-d52164bd26b0/xsdr-front-01_jpg_md-xl.jpg)
-![Architecture](https://www.crowdsupply.com/img/fa7c/3d88e862-33aa-41a1-9de6-a15d76e7fa7c/xsdr-block-diagram.svg)
+*Vue annotée d’une autre révision du module. [Wavelet Lab](https://github.com/wavelet-lab/docs/blob/main/source/_static/hw_xsdr.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 
-Il existe des cartes d'adaptation PCI vers M2 avec les ports SMA déjà prêt à etre branchés
-
-![Carte PCI vers M2](https://www.crowdsupply.com/img/b575/e9343c69-e3c5-4db1-bd40-01f7d93fb575/m2-pcie-breakout-angle-01_jpg_md-xl.jpg)
+Il existe également des adaptateurs PCIe vers M.2 avec des connecteurs SMA.
 
 ------------------------------------------------------------------------
 

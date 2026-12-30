@@ -10,7 +10,9 @@ tags:
   - FTX-1
   - WSJT-X
 cover:
-  image: "https://github.com/user-attachments/assets/8a9ff053-9feb-4779-ba4d-c3384b9610d4"
+  image: "images/Raspberry_Pi_3_Model_B.jpg"
+  alt: "Raspberry Pi 3 modèle B"
+  caption: "Raspberry Pi 3 modèle B, exemple de plateforme de compilation. [JvA43](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)"
 
 ---
 

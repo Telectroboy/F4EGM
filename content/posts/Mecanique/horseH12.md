@@ -6,6 +6,8 @@ tags: ["renault", "horse", "h12", "hybride", "e-tech", "0w20", "moteur thermique
 
 cover:
   image: "https://github.com/user-attachments/assets/2daeac59-3596-4a8d-af67-3ed6254fce58"
+  alt: "Montage illustratif sur la motorisation hybride"
+  caption: "Illustration d’ambiance, sans valeur documentaire. [Présentation du H12 Concept par Repsol](https://www.repsol.com/en/press-room/press-releases/2026/horse-powertrain-repsol-develop-highly-efficient-hybrid-powertrain-running-one-hundered-percent-renewable/index.cshtml)"
 
 ---
 

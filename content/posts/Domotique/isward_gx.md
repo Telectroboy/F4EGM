@@ -6,12 +6,12 @@ tags: ["ISWARD GX", "Jetson Nano", "AI Vision", "CAD", "Hardware", "Tondeuse aut
 draft: false
 
 cover:
-  image: "https://github.com/user-attachments/assets/6e8a572b-53ad-4fc8-907e-551b87e1c364"
+  image: "https://github.com/user-attachments/assets/3e77a95c-205e-45f0-8980-3dda9b150b8c"
+  alt: "Tondeuse ISWARD GX"
+  caption: "Visuel de présentation de la tondeuse ISWARD GX."
 ---
 
 # ISWARD-GX : Reverse Engineering et améliorations complètes
-
-![ISWARD GX](https://github.com/user-attachments/assets/3e77a95c-205e-45f0-8980-3dda9b150b8c)
 
 Je travaille sur la tondeuse autonome **ISWARD GX** dans une démarche de **reverse engineering**. L’objectif est de comprendre le système complet, d’optimiser le matériel et le logiciel, et d’améliorer la fiabilité globale.  
 

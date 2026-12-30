@@ -6,7 +6,9 @@ tags: ["radioamateur", "RF", "bruit", "électronique", "LNA", "conception"]
 categories: ["Technique"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/fe88ffe2-e539-446f-aca1-4dafd1a06fb0"
+  image: "images/Resistors.jpg"
+  alt: "Assortiment de résistances électroniques"
+  caption: "[Résistances](https://commons.wikimedia.org/wiki/File:Resistors.jpg) par Omegatron · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)"
 ---
 
 # Résistances et bruit en radioamateur : comprendre le bruit thermique et le bruit 1/f pour concevoir des étages réellement silencieux

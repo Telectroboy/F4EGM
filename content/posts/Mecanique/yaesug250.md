@@ -4,7 +4,9 @@ draft: false
 title: "Réparation d'un rotor Yaesu G-250"
 
 cover:
-  image: "https://github.com/user-attachments/assets/d5002517-ff79-454f-80e7-98196e3275a0"
+  image: "https://i.goopics.net/ykmivm.jpg"
+  alt: "Modélisation 3D de la pièce du rotor Yaesu G-250"
+  caption: "Modèle 3D de la pièce de rechange."
 
 ---
 ## Restauration d’un rotor G-250 – Reconstruction mécanique en impression 3D

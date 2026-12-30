@@ -11,7 +11,8 @@ tags:
   - Wavelog
   - FT8
 cover:
-  image: "https://github.com/user-attachments/assets/056046c5-6652-41bd-81b4-b8bdc0b08666"
+  image: "/images/wavelogstoat-flux.svg"
+  alt: "WSJT-X envoie le QSO à WaveLogStoat en UDP sur le port 2333, puis WaveLogStoat le transmet à Wavelog en HTTPS"
 
 ---
 

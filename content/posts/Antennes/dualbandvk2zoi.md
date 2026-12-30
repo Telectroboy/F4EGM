@@ -5,9 +5,9 @@ author: "F4EGM"
 tags: ["antenne", "VHF", "UHF", "DIY", "Flower Pot", "RG58", "3D print"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/af507df9-42a2-46d2-92a3-da21552632aa"
-  alt: "DualBandFlowerPot"
-  caption: "DualBandFlowerPot"
+  image: "https://vk2zoi.com/assets/highgain-1.png"
+  alt: "Schéma de l’antenne Flower Pot bibande"
+  caption: "[Schéma de construction de VK2ZOI](https://vk2zoi.com/articles/dual-band-high-gain-flower-pot/)"
 ---
 
 # Antenne Dual-Band High Gain Flower Pot
@@ -16,8 +16,6 @@ Voici une antenne que j’ai réalisée récemment et qui fonctionne **remarquab
 
  Article original (avec tous les schémas et explications détaillées) :  
 **https://vk2zoi.com/articles/dual-band-high-gain-flower-pot/**
-
-[![Schéma VK2ZOI](https://vk2zoi.com/assets/highgain-1.png)]
 
 Je l’utilise **en intérieur** pour attaquer le relais local **F5ZCE** avec un petit poste de **5 W**, et les résultats sont très satisfaisants.
 

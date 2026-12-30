@@ -5,7 +5,8 @@ draft: false
 tags: ["FT2", "WSJT-X", "Modes numériques", "HF", "Contest", "Digital"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/3b46d35f-ed52-47fa-b63a-0c9377d9750a"
+  image: "https://github.com/user-attachments/assets/493c34ba-439e-4971-acc7-bff6559d1c09"
+  alt: "Capture de l’interface de WSJT-X"
 
 ---
 

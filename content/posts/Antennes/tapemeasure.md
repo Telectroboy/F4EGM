@@ -4,7 +4,7 @@ draft = false
 title = "Antenne Yagi VHF UHF en mètre Ruban !"
 
 [cover]
-  image = "https://github.com/user-attachments/assets/1917b5b8-5070-458d-8f20-e12c2f786962"
+  image = "https://i.goopics.net/4v7wsz.jpg"
   alt = "Antenne Yagi VHF/UHF en mètre ruban"
   caption = "Yagi 3+2 éléments – version mètre ruban"
 +++

@@ -6,7 +6,8 @@ draft: false
 tags: [Renault, EESM, moteur électrique, reverse engineering, roulements, Zoe, Megane E-Tech]
 
 cover:
-  image: "https://github.com/user-attachments/assets/a24381a3-f2ae-4913-8b94-981d93136882"
+  image: "https://github.com/user-attachments/assets/b6da9917-0033-4ca9-9658-1f367f6027e3"
+  alt: "Rotor et roulement d’un moteur électrique Renault"
 
 ---
 

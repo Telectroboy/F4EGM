@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<title>Du QSO au carnet de trafic</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1d374c"/></pattern></defs>
+<rect width="1200" height="420" fill="#0b1c2b"/><rect width="1200" height="420" fill="url(#grid)"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#f2fafb">
+<text x="600" y="77" font-size="35" font-weight="bold">Du QSO au carnet de trafic</text>
+<path d="M255 225H437m326 0h182m-528-17 20 17-20 17m508-34 20 17-20 17" stroke="#69ecce" stroke-width="6" fill="none"/>
+<g fill="#123046" stroke="#4aa5bb" stroke-width="3"><rect x="30" y="157" width="225" height="136" rx="18"/><rect x="450" y="157" width="300" height="136" rx="18"/><rect x="958" y="157" width="212" height="136" rx="18"/></g>
+<g font-size="34" font-weight="bold"><text x="142" y="235">WSJT-X</text><text x="600" y="235">WaveLogStoat</text><text x="1064" y="235">Wavelog</text></g>
+<g font-size="26" fill="#69ecce"><text x="350" y="192">UDP 2333</text><text x="855" y="192">HTTPS</text></g>
+<g font-size="25" fill="#c6d9e8"><text x="142" y="350">QSO validé</text><text x="600" y="350">Lecture des champs ADIF</text><text x="1064" y="350">Enregistrement</text></g></g></svg>

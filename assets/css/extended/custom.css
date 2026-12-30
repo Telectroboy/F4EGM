@@ -143,3 +143,5 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
 .post-single > .entry-cover figcaption {color:var(--secondary);font-size:14px}
 .post-content img:not(.in-text) {display:block}
 @media(max-width:720px){.post-entry .entry-cover img {height:clamp(155px,48vw,270px)}}
+
+.post-content img[src$="/hw_xsdr.png"] { background: white; padding: 12px; }

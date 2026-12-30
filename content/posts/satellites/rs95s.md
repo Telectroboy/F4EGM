@@ -5,10 +5,9 @@ title: "QMR-KWT-2 (RS95S) — Répéteur FM VHF/UHF : fréquences et suivi en di
 tags: ["satellite", "cubesat", "fm", "vhf", "uhf", "amsat", "qmr-kwt-2", "rs95s"]
 
 cover:
-  image: "https://github.com/user-attachments/assets/7f506c2a-f38a-4c67-82e7-c6fcf356b0c5"
+  image: "https://i.goopics.net/envghc.jpg"
+  alt: "Satellite QMR-KWT-2"
 ---
-
-![QMR-KWT-2](https://i.goopics.net/envghc.jpg)
 
 ## QMR-KWT-2 en bref
 
