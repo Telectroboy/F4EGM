@@ -1,0 +1,144 @@
+{
+  "portable": [
+    {
+      "src": "station/ftx1.jpg",
+      "caption": "Le Yaesu FTX-1 Optima sur 20 m au camping, micro en main.",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "src": "station/qmx-atu.jpg",
+      "caption": "Mon QMX+ et son coupleur ATU-100, avec le manipulateur au premier plan.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "station/uv390.jpg",
+      "caption": "Le TYT UV390 GPS sur le bureau, avec le FT-991 à l’arrière-plan.",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "dm9100": [
+    {
+      "src": "station/dm9100.jpg",
+      "caption": "Le Hongkaide DM9100 rallumé sur le banc.",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "src": "station/dm9100-carte.jpg",
+      "caption": "L’envers de la façade du DM9100 et sa carte électronique.",
+      "width": 1600,
+      "height": 715
+    }
+  ],
+  "d578": [
+    {
+      "src": "station/d578-pa.jpeg",
+      "caption": "Gros plan sur l’étage de puissance VHF du D578UV Plus.",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "src": "images/d578uv-plus-carte.jpg",
+      "caption": "La carte après remontage du transistor de puissance.",
+      "width": 477,
+      "height": 498
+    },
+    {
+      "src": "station/d578-mesure.jpg",
+      "caption": "À 145,025 MHz, le wattmètre indique 50,6 W et un ROS de 1,14.",
+      "width": 398,
+      "height": 428
+    }
+  ],
+  "efhw": [
+    {
+      "src": "station/efhw-jardin.jpg",
+      "caption": "Première installation de l’EFHW au jardin, avant le changement de transformateur.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "station/efhw-qrp.jpg",
+      "caption": "La version QRP avec ses 20 m de fil enroulés, avant le déplacement du choke.",
+      "width": 900,
+      "height": 1200
+    }
+  ],
+  "atas": [
+    {
+      "src": "station/atas-moteur.jpg",
+      "caption": "Le mécanisme de l’ATAS-120 démonté, avec son moteur à droite.",
+      "width": 1600,
+      "height": 716
+    },
+    {
+      "src": "station/atas-extraction.jpg",
+      "caption": "Extraction du morceau d’écrou resté collé dans le tube.",
+      "width": 1600,
+      "height": 414
+    },
+    {
+      "src": "station/atas-modele.jpg",
+      "caption": "Mon modèle 3D de l’écrou RA0639300.",
+      "width": 1007,
+      "height": 891
+    },
+    {
+      "src": "station/atas-ecrou.jpg",
+      "caption": "La pièce imprimée et taraudée en M6, présentée sur la vis.",
+      "width": 1600,
+      "height": 798
+    }
+  ],
+  "jpole": [
+    {
+      "src": "station/jpole-cuivre.jpg",
+      "caption": "Les éléments de la J-Pole en tube de cuivre de 8 mm.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "station/jpole-support.jpg",
+      "caption": "Essai en extérieur avec un support en bois pour rigidifier l’ensemble.",
+      "width": 900,
+      "height": 1200
+    }
+  ],
+  "sat": [
+    {
+      "src": "station/yagi-ruban.jpg",
+      "caption": "La Yagi bibande, avec ses éléments en mètre ruban et le portable raccordé.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "station/qfh-vna.jpg",
+      "caption": "Ma petite QFH pour 1,7 GHz reliée à l’analyseur pendant le réglage.",
+      "width": 900,
+      "height": 1200
+    }
+  ],
+  "dossiers": [
+    {
+      "src": "radiales-dx-commander/dx-commander.jpg",
+      "caption": "Le départ des radiales au pied de la verticale. [Photo publiée sur eHam](https://www.eham.net/article/45472) · [Le dossier DX Commander](/posts/antennes/radiales-dx-commander/)",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "src": "dipole-coude/geometrie.png",
+      "caption": "Replier le fil pour tenir dans un jardin de 13,72 m. [Schéma F4EGM et étude du dipôle coudé](/posts/antennes/dipole-coude/)",
+      "width": 1291,
+      "height": 619
+    },
+    {
+      "src": "dipole-eventail/KU6Z-point-alimentation.jpg",
+      "caption": "La jonction des fils du 40 et du 20 m. [Photo d’Aaron, KU6Z](https://aaronryan.com/wordpress_ham/?p=155) · [Le dipôle éventail](/posts/antennes/dipole-eventail/)",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

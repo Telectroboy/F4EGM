@@ -1,0 +1,11 @@
+{{- $items := index hugo.Data.station (.Get 0) -}}
+<div class="station-grid station-grid-{{ len $items }}">
+  {{- range $items }}
+  <figure>
+    <img loading="lazy" decoding="async" width="{{ .width }}" height="{{ .height }}"
+         src="https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/{{ .src }}"
+         alt="{{ index (split .caption ". [") 0 }}">
+    <figcaption>{{ .caption | markdownify }}</figcaption>
+  </figure>
+  {{- end }}
+</div>
