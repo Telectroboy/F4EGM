@@ -6,7 +6,7 @@ author: "F4EGM"
 tags: ["usdr", "xsdr", "waveletlab", "lms7002m", "ad9363", "gnuradio", "mimo", "rf"]
 
 cover:
-  image: "/images/xsdr-front.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/materiel/xsdr-front.png"
   alt: "Face avant du module xSDR au format M.2"
   caption: "Module xSDR · [Wavelet Lab](https://github.com/wavelet-lab/docs/blob/main/source/_static/xsdr-front.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
 ---
@@ -40,7 +40,7 @@ Caractéristiques principales :
 - FPGA intégré mis à jour
 - Plateforme web wsdr.io pour applications RF en navigateur
 
-![Repérage des connecteurs sur une carte xSDR](/images/hw_xsdr.png)
+![Repérage des connecteurs sur une carte xSDR](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/materiel/hw_xsdr.png)
 
 *Vue annotée d’une autre révision du module. [Wavelet Lab](https://github.com/wavelet-lab/docs/blob/main/source/_static/hw_xsdr.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 

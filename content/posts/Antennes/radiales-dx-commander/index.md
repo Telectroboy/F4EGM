@@ -8,9 +8,8 @@ description: "Nombre de radiales, longueur, pertes dans le sol et rendement : ce
 tags: ["HF", "Antenne", "DX Commander", "Radiales", "N6LF", "DX"]
 categories: ["Antennes"]
 cover:
-  image: "plan-sol-32-radiales.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/plan-sol-32-radiales.png"
   alt: "Plan de sol de 32 radiales réparties autour d'une verticale"
-  relative: true
   hiddenInSingle: true
 ---
 
@@ -49,7 +48,7 @@ Il ne se limite pas à mesurer le ROS au pied de l'antenne : il mesure aussi le 
 | 16 | +3,76 dB | +3,95 dB |
 | 32 | +4,16 dB | +4,04 dB |
 
-![Évolution du signal relatif selon le nombre et la longueur des radiales](n6lf-40m-longueurs.png)
+![Évolution du signal relatif selon le nombre et la longueur des radiales](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/n6lf-40m-longueurs.png)
 
 *Figure 1. Retracé des mesures de N6LF, QEX, janvier-février 2009, partie 2, tableau 4. Référence commune : quatre radiales de 10,06 m. Les points sont mesurés. Les segments servent uniquement à guider la lecture.*
 
@@ -63,7 +62,7 @@ Il ne faut pas en conclure que raccourcir les fils améliore toujours le rendeme
 
 Avec les fils de 10,06 m, le passage de quatre à seize radiales donne +3,76 dB. Cela correspond à un rapport de puissance de 10^(3,76/10), soit 2,38. Dans la direction de mesure, 100 W avec seize radiales produisent donc le même niveau de signal qu'environ 238 W avec la configuration de référence, toutes choses égales par ailleurs.
 
-![Puissance de référence équivalente, sur la base de 100 W émis](puissance-equivalente.png)
+![Puissance de référence équivalente, sur la base de 100 W émis](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/puissance-equivalente.png)
 
 Le passage de seize à trente-deux fils n'apporte ensuite que 0,40 dB dans cet essai. Avec des fils de 6,40 m, passer de quatre à seize apporte 0,87 dB, car la référence à quatre fils courts était déjà meilleure.
 
@@ -73,7 +72,7 @@ Dans une autre série d'essais, N6LF ajoute de 0 à 64 radiales autour de diffé
 
 N6LF teste une autre approche sur 7,2 MHz. Il compare un grand nombre de radiales posées au sol avec quatre radiales et le point d'alimentation surélevés à environ 1,22 m [2].
 
-![Mesure comparant les radiales au sol aux radiales surélevées](radiales-sol-surelevees.png)
+![Mesure comparant les radiales au sol aux radiales surélevées](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/radiales-sol-surelevees.png)
 
 | Configuration | Signal par rapport à quatre radiales au sol |
 |---|---:|
@@ -102,7 +101,7 @@ La partie 6 des travaux de N6LF traite des bandes 40, 20, 15 et 10 m avec une ve
 
 *Valeurs en dB par rapport à C2, d'après le tableau 3 de la partie 6. Les longueurs des radiales dédiées sont proches de 10,06 m, 5,12 m, 3,44 m et 2,56 m pour les quatre bandes.*
 
-![Signal relatif de différents réseaux au sol sur quatre bandes](n6lf-multibande.png)
+![Signal relatif de différents réseaux au sol sur quatre bandes](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/n6lf-multibande.png)
 
 Quatre fils quart d'onde sur 40 m seuls donnent des résultats médiocres sur plusieurs bandes. Les douze autres radiales de la configuration multibande contribuent aussi au retour HF sur 40 m, même si elles ont été coupées pour des fréquences supérieures.
 
@@ -128,7 +127,7 @@ Voici quelques configurations que j'envisagerais pour une DX Commander au sol, s
 | DX fixe, terrain disponible | 32 | 6 m | 192 m | 12 m |
 | Densification | 48 | 5 m | 240 m | 10 m |
 
-![Plan de sol proposé : 32 radiales de 6 m](plan-sol-32-radiales.png)
+![Plan de sol proposé : 32 radiales de 6 m](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/radiales-dx-commander/plan-sol-32-radiales.png)
 
 Avec 200 m de cuivre disponibles, 32 radiales de 6 m utilisent 192 m. Les 8 m restants servent de marge de coupe, de réparation ou de raccordement. Avec les 4 % de marge du calculateur, il faut prévoir 199,68 m au total. Un terrain étroit peut justifier une répartition asymétrique et des fils de longueurs différentes. Sur 80 m, prévoir si possible quelques fils plus longs et comparer sur le terrain. L'étude multibande de N6LF citée ici ne couvre pas le 80 m.
 

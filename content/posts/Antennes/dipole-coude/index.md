@@ -8,9 +8,8 @@ description: "Vérification d'une vidéo sur les dipôles coudés, données W4RN
 tags: ["HF", "Antennes", "Dipôle", "40m", "DX", "W4RNL", "NEC"]
 categories: ["Antennes"]
 cover:
-  image: "geometrie.png"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/geometrie.png"
   alt: "Dipôle droit et dipôle en U de 20,12 m dans un jardin de 13,72 m"
-  relative: true
   hiddenInSingle: true
 ---
 
@@ -35,7 +34,7 @@ Vers la 36ᵉ seconde, on voit un dipôle alimenté au centre, une section droit
 
 Si l'antenne est centrée dans le jardin, il reste 0,762 m de marge de chaque côté (au sens géométrique seulement, pas une distance de sécurité). Il faut aussi réserver au moins la profondeur nécessaire aux deux retours et aux attaches isolantes. La partie centrale représente 12,192/20,1168 = 60,6 % de la longueur totale. L’envergure diminue de 39,4 % par rapport à la même longueur déroulée, sans supprimer du fil.
 
-![Dimensions de la configuration de la vidéo, schéma original F4EGM](geometrie.png)
+![Dimensions de la configuration de la vidéo, schéma original F4EGM](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/geometrie.png)
 
 La formule de départ de l’ARRL [1] donne une longueur en mètres de 142,6464/f, avec f en MHz. On l'arrondit souvent à 143/f. Pour 7,100 MHz :
 
@@ -54,7 +53,7 @@ I(s)/I₀ ≈ cos(πs/L), pour −L/2 ≤ s ≤ L/2.
 
 Le courant est maximal au centre et tend vers zéro aux extrémités. En revanche, la tension RF peut être élevée à l'extrémité ouverte. Cette opposition courant/tension est classique [2,3]. La formule sert ici à comprendre et à construire un modèle pédagogique ; sur un fil coudé le courant réel dépend du couplage et des conditions aux limites.
 
-![Distribution de courant approximative et position des coudes](courant.png)
+![Distribution de courant approximative et position des coudes](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/courant.png)
 
 Dans le cas du dipôle de 20,1168 m, le courant au coude vaut cos(π × 12,192/20,1168 ÷ 2) ≈ 0,580 I₀. Ce n'est pas nul. La partie centrale représente environ 81,5 % de l'intégrale de l'amplitude du courant et 90,7 % de l'intégrale du carré de son amplitude, en utilisant cette loi de courant. Pour un ratio p = W/L :
 
@@ -79,7 +78,7 @@ Dans *Making a Dipole Fit the Space Available*, Cebik publie plusieurs séries d
 
 Données transcrites des tableaux de W4RNL, calcul des différences par soustraction. Sa colonne de taille nominale est la longueur centrale rapportée au dipôle droit de 40,05 m ; ce n'est pas la part centrale rapportée au fil coudé. Les 24,69 m sur 41,15 m donnent 60 % du fil coudé, presque exactement la proportion observée dans la vidéo. Un écart de −0,37 dB pour ce cas horizontal conforte donc l'ordre de grandeur annoncé. Il ne valide pas les dimensions exactes de la vidéo : bande, sol, hauteur et paramètres de calcul ne sont pas établis comme identiques.
 
-![Écart de gain à 45 degrés dans les simulations publiées de W4RNL](cebik-comparaison.png)
+![Écart de gain à 45 degrés dans les simulations publiées de W4RNL](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/cebik-comparaison.png)
 
 Le résultat est moins favorable si les extrémités descendent vers le sol. Les données disponibles dans cette série verticale s'arrêtent à 27,74 m de partie centrale, soit 68 % du fil coudé : on ne prolonge pas arbitrairement la courbe au-delà.
 
@@ -119,11 +118,11 @@ Le gain indiqué est celui de l’antenne à 7,1 MHz, à 10° d’élévation et
 
 Le passage du fil droit au U horizontal coûte **0,27 dB** dans cette direction à puissance acceptée égale. En revanche, la résonance monte d’environ **210 kHz**. Voilà pourquoi je garderais du fil en réserve. Même avec une résistance proche de 50 Ω, la réactance du U suffit à faire monter le ROS à plus de 3. Ces valeurs dépendent du sol et de la géométrie retenus.
 
-[Télécharger les 16 modèles NEC-2 et les tableaux CSV, dont les balayages d’impédance](dipole-coude-donnees.zip)
+[Télécharger les 16 modèles NEC-2 et les tableaux CSV, dont les balayages d’impédance](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/dipole-coude-donnees.zip)
 
 ## 5. Et pour le DX ?
 
-![Coupes de directivité en azimut à 15 degrés, modèle simplifié](diagrammes-dx.png)
+![Coupes de directivité en azimut à 15 degrés, modèle simplifié](https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/dipole-coude/diagrammes-dx.png)
 
 Il faut regarder le signal aux angles utiles à la liaison, par exemple 10° et 15° pour une exploration à faible élévation, plutôt que de comparer deux maxima. Les lobes peuvent changer avec la géométrie. La présence d'un plan de sol parfait dans le calcul augmente la directivité dans certaines directions par réflexion ; elle ne représente pas un sol de jardin réel.
 

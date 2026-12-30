@@ -6,7 +6,7 @@ tags: ["radioamateur", "RF", "bruit", "électronique", "LNA", "conception"]
 categories: ["Technique"]
 
 cover:
-  image: "images/Resistors.jpg"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/materiel/Resistors.jpg"
   alt: "Assortiment de résistances électroniques"
   caption: "[Résistances](https://commons.wikimedia.org/wiki/File:Resistors.jpg) par Omegatron · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)"
 ---

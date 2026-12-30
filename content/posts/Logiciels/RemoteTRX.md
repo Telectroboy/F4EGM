@@ -12,7 +12,7 @@ tags:
   - radioamateur
   - remote
 cover:
-  image: "images/Raspberry_Pi_Zero_W.jpg"
+  image: "https://raw.githubusercontent.com/Telectroboy/F4EGM/master/medias/materiel/Raspberry_Pi_Zero_W.jpg"
   alt: "Carte Raspberry Pi Zero W"
   caption: "[Raspberry Pi Zero W](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Zero_W.jpg) par desmodex · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)"
 
