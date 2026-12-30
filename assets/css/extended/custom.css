@@ -75,3 +75,14 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
   .pagination {gap:6px}
   .first-entry .entry-header h2 {font-size:26px}
 }
+
+/* Les articles occupent la fenêtre, indépendamment de la grille des listes. */
+.main:has(> article.post-single) {
+  width: 100%;
+  max-width: none;
+  padding-inline: clamp(16px, 2.5vw, 48px);
+}
+.post-single .post-content {overflow-wrap: anywhere}
+.post-single .post-content :is(img,video,iframe,svg) {max-width:100%}
+.post-single .post-content img:not(.in-text) {margin-inline:auto}
+.post-single .post-content iframe[width="100%"] {display:block;width:100%}
