@@ -1,187 +1,77 @@
-/* ==========================================
-   FOND GLOBAL (toujours visible)
-   ========================================== */
+/* Le fond photographique reste visible autour des zones de lecture. */
+:root {
+  --nav-width: 1352px;
+  --secondary: #485968;
+  --border: #cbd6dd;
+  --accent: #005b75;
+  --surface: rgba(248,251,253,.97);
+  --action: #005b75;
+  --on-action: white;
+}
+:root[data-theme="dark"] {
+  --theme: #10191f;
+  --entry: #1e2c36;
+  --primary: #f3f7fa;
+  --content: #e2eaf0;
+  --secondary: #bccbd5;
+  --border: #405462;
+  --code-bg: #22323d;
+  --accent: #83dcef;
+  --surface: rgba(16,25,31,.97);
+  --action: #83dcef;
+  --on-action: #10232c;
+}
 body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background-image: url(/images/fondF4EGM.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    z-index: -2; /* sous tout */
-    filter: brightness(.55) contrast(1.1);
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(#071c3055,#071c3055),url(/images/fondF4EGM.png) center/cover no-repeat;
+  z-index: -1;
 }
-
-/* ==========================================
-   OVERLAY SUR LA ZONE D'ÉCRITURE + MENU
-   ========================================== */
-body .main::before,
-body .nav::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 12px;
-    z-index: -1; /* entre fond et texte */
-    backdrop-filter: blur(6px);
-    transition: background-color 0.3s ease, -webkit-mask-image 0.3s ease;
-    
-    /* BORDS DÉGRADÉS pour transition douce 
-    -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 90%, rgba(0,0,0,0) 100%);
-    mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 90%, rgba(0,0,0,0) 100%);
-    mask-repeat: no-repeat;
-    mask-position: center;
-    mask-size: cover;
-}*/
-    /* Masque dégradé sur tous les bords */
-    -webkit-mask-image: 
-        linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0));
-    -webkit-mask-composite: destination-in;
-    mask-image: 
-        linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0));
-    mask-composite: intersect;
-
-    /* Combinaison pour haut/bas */
-    -webkit-mask-image: 
-        linear-gradient(to top, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0)),
-        linear-gradient(to left, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0));
-    -webkit-mask-composite: destination-in;
-    mask-image: 
-        linear-gradient(to top, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0)),
-        linear-gradient(to left, rgba(0,0,0,0), rgba(0,0,0,1) 5%, rgba(0,0,0,1) 95%, rgba(0,0,0,0));
-    mask-composite: intersect;
+.header, .main, .footer {background:var(--surface);color:var(--primary)}
+.header-nav {align-items:center;line-height:48px; padding-block:6px}
+.menu {max-width:100%;min-width:0;gap:18px}
+.menu a:hover,.menu .active,.post-content a:not(.anchor) {color:var(--accent)}
+.theme-toggle {width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;background:var(--entry)}
+.theme-toggle svg {width:21px;height:21px}
+.main {max-width:1060px;margin:20px auto;padding:clamp(16px,3vw,36px);border-radius:14px}
+.footer {border-radius:12px 12px 0 0;color:var(--secondary)}
+.main:has(> article.post-entry), .main:has(> article.first-entry) {
+  display:grid;max-width:1400px;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
 }
-
-/* ==========================================
-   LIGHT MODE
-   ========================================== */
-html[data-theme="light"] body .main::before,
-html[data-theme="light"] body .nav::before {
-    background-color: rgba(255,255,255,0.6); /* même luminosité */
+.main > :not(article.post-entry), .main > article.first-entry {grid-column:1/-1;min-width:0}
+.main > article.post-entry {margin:0;min-width:0;border-radius:14px;box-shadow:0 4px 12px #071c3010}
+.main > article.post-entry:hover {border-color:var(--accent)}
+.main > article.first-entry {margin:0;min-height:auto}
+.entry-cover img {width:100%;display:block}
+.post-entry .entry-cover img {height:180px;object-fit:cover}
+.first-entry .entry-cover img {height:clamp(200px,32vw,350px);object-fit:contain;background:var(--entry)}
+.entry-content {color:var(--content)}
+.post-content table th {background:var(--code-bg)}
+.post-content img {height:auto}
+.page-footer {grid-column:1/-1;padding-block:8px}
+.pagination,.paginav {gap:12px;flex-wrap:wrap}
+.pagination a {
+  background:var(--action);color:var(--on-action);display:inline-flex;align-items:center;
+  justify-content:center;min-height:46px;font-size:16px;font-weight:650;line-height:1.35;
+  padding:10px 20px;border-radius:10px
 }
-
-/* ==========================================
-   DARK MODE
-   ========================================== */
-html[data-theme="dark"] body .main::before,
-html[data-theme="dark"] body .nav::before {
-    background-color: rgba(0,0,0,0.5); /* même luminosité */
+.paginav {border:none;background:none}
+.paginav a {width:calc(50% - 6px);background:var(--entry);color:var(--primary);border:1px solid var(--border);line-height:1.45}
+.paginav .title {color:var(--accent);font-weight:700}
+.pagination a:hover,.paginav a:hover .title {text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:1200px){
+  .main:has(> article.post-entry),.main:has(> article.first-entry){grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
-/* ==========================================
-   POSITIONNEMENT RELATIF DES ZONES
-   ========================================== */
-body .main,
-body .nav {
-    position: relative;
-    z-index: 0;
-    border-radius: 10px;
-    padding: 2rem;
-    background: transparent; /* l’overlay ::before gère le flou / couleur */
-}
-
-/* ==========================================
-   TEXTE
-   ========================================== */
-body .main,
-body .nav,
-body .main * {
-    color: var(--primary); /* ou définir selon thème */
-}
-
-/****************************************************************************************/
-/* ====== LAYOUT "Korben-like" : hero + grid responsive ====== */
-
-/* 1) Largeur desktop */
-.main {
-  max-width: 1400px;
-}
-
-/* IMPORTANT : on ne met la grille QUE sur les pages listes.
-   PaperMod ajoute souvent .list sur body/html selon pages.
-   On cible plusieurs cas sûrs sans casser les pages single. */
-body.list main.main,
-body.home main.main,
-body main.main:has(> article.post-entry) {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-  align-items: stretch;
-}
-
-/* Le hero en pleine largeur */
-body.list main.main > article.first-entry,
-body.home main.main > article.first-entry,
-body main.main:has(> article.post-entry) > article.first-entry {
-  grid-column: 1 / -1;
-}
-
-/* Empêcher le cover du hero d'exploser */
-body.list .first-entry .entry-cover img,
-body.home .first-entry .entry-cover img {
-  width: 100%;
-  height: 320px;
-  object-fit: cover;
-  display: block;
-}
-
-/* Cartes (hors hero) */
-body.list main.main > article.post-entry,
-body.home main.main > article.post-entry,
-body main.main:has(> article.post-entry) > article.post-entry {
-  margin: 0 !important;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 10px 26px rgba(0,0,0,0.10);
-  transition: transform .15s ease, box-shadow .15s ease;
-}
-
-body.list main.main > article.post-entry:hover,
-body.home main.main > article.post-entry:hover,
-body main.main:has(> article.post-entry) > article.post-entry:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 34px rgba(0,0,0,0.14);
-}
-
-/* Covers des cartes */
-body.list main.main > article.post-entry .entry-cover img,
-body.home main.main > article.post-entry .entry-cover img,
-body main.main:has(> article.post-entry) > article.post-entry .entry-cover img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  display: block;
-}
-
-/* Clamp de l'extrait */
-body.list main.main > article.post-entry .entry-content,
-body.home main.main > article.post-entry .entry-content,
-body main.main:has(> article.post-entry) > article.post-entry .entry-content {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  opacity: 0.9;
-}
-
-/* Responsive */
-@media (max-width: 1200px) {
-  body.list main.main,
-  body.home main.main,
-  body main.main:has(> article.post-entry) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  body.list .first-entry .entry-cover img,
-  body.home .first-entry .entry-cover img { height: 280px; }
-}
-
-@media (max-width: 720px) {
-  body.list main.main,
-  body.home main.main,
-  body main.main:has(> article.post-entry) {
-    grid-template-columns: 1fr;
-  }
-  body.list .first-entry .entry-cover img,
-  body.home .first-entry .entry-cover img { height: 220px; }
+@media(max-width:720px){
+  .main:has(> article.post-entry),.main:has(> article.first-entry){grid-template-columns:1fr}
+  .main {margin:10px auto}
+  .header-nav {padding-inline:16px;line-height:44px}
+  .logo {width:100%;justify-content:space-between}
+  .logo a {font-size:20px}
+  .paginav a {width:100%}
+  .pagination a {font-size:14px;padding-inline:12px}
+  .pagination {gap:6px}
+  .first-entry .entry-header h2 {font-size:26px}
 }

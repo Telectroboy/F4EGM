@@ -1,3 +1,4 @@
+defaultContentLanguage = "fr"
 baseURL = "https://www.f4egm.ovh/"
 locale = "fr-FR"
 title = "Radio&Tech - F4EGM"
@@ -5,6 +6,7 @@ theme = "PaperMod"
 icon = "/images/papermod_header_logo_f4egm.png"
 
 [params]
+  ShowPageNums = true
   ShowToc = false
   TocOpen = false
   ShowReadingTime = true
