@@ -44,7 +44,7 @@ body::before {
 .main > article.post-entry:hover {border-color:var(--accent)}
 .main > article.first-entry {margin:0;min-height:auto}
 .entry-cover img {width:100%;display:block}
-.post-entry .entry-cover img {height:180px;object-fit:cover}
+.post-entry .entry-cover img {height:clamp(170px,15vw,230px);object-fit:contain;object-position:center}
 .first-entry .entry-cover img {height:clamp(200px,32vw,350px);object-fit:contain;background:var(--entry)}
 .entry-content {color:var(--content)}
 .post-content table th {background:var(--code-bg)}
@@ -131,3 +131,15 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
   .first-entry .entry-header {align-self:end}
   .first-entry .entry-footer {align-self:start}
 }
+
+/* Présenter les schémas, captures et photos sans rogner leurs bords. */
+.entry-cover {align-items:center;justify-content:center}
+.post-entry .entry-cover {background:var(--code-bg);border-radius:var(--radius);overflow:hidden}
+.post-single > .entry-cover img {width:auto;max-width:100%;height:auto;max-height:clamp(300px,54vh,620px);object-fit:contain;object-position:center}
+.entry-cover img[src*="papermod_header_logo"] {background:#0d2435;padding:12px}
+.entry-cover img[src*="anytone-d578uv-pro.png"] {background:white}
+.entry-cover img[src$="/credits.png"] {image-rendering:pixelated;background:black}
+.post-single > .entry-cover img[src$="/credits.png"] {width:min(320px,100%)}
+.post-single > .entry-cover figcaption {color:var(--secondary);font-size:14px}
+.post-content img:not(.in-text) {display:block}
+@media(max-width:720px){.post-entry .entry-cover img {height:clamp(155px,48vw,270px)}}

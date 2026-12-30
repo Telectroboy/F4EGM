@@ -3,8 +3,11 @@ title: "Mise à jour : WSJT-X Improved 3.1.0 (260226) et arrivée du mode FT2"
 date: 2026-02-26
 draft: false
 tags: ["radioamateur", "WSJT-X", "FT8", "FT4", "FT2", "numérique", "weak-signal"]
+cover:
+  image: "/images/wsjtx-improved-310.png"
+  alt: "Fenêtre de WSJT-X Improved 3.1.0"
 ---
-<img width="1276" height="695" alt="image" src="https://github.com/user-attachments/assets/23cd3ef7-2324-43b3-a7ec-08ae24580717" />
+
 <img width="530" height="238" alt="image" src="https://github.com/user-attachments/assets/971452f1-b632-43f7-bd75-edd9dbadde86" />
 
 

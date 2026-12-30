@@ -12,6 +12,10 @@ tags:
   - "TYT MD-UV390"
   - "Firmware"
 showToc: true
+cover:
+  image: "/posts/logiciels/opengd77-channelname-v1/aprsfi.png"
+  alt: "Balise F4EGM-7 sur APRS.fi avec le nom du canal F5ZCE"
+  hiddenInSingle: true
 ---
 
 Une balise APRS OpenGD77 peut annoncer la fréquence sur laquelle l'opérateur est joignable en phonie. Lorsque l'option **Transmit QSY** est activée, le texte ajouté à la trame reprend normalement une fréquence, par exemple :
@@ -26,7 +30,7 @@ Cette modification, appelée **APRS Channel Name RC1**, a été **testée sur un
 
 ## Validation en émission : capture APRS.fi
 
-![Capture APRS.fi montrant la balise F4EGM-7 et le texte F5ZCE Bascule toff +000 TYT UV390GPS](aprsfi.png)
+![Capture APRS.fi montrant la balise F4EGM-7 et le texte F5ZCE Bascule toff +000 TYT UV390GPS](/posts/logiciels/opengd77-channelname-v1/aprsfi.png)
 
 *Capture APRS.fi fournie après l'essai en émission sur TYT MD-UV390 GPS.*
 

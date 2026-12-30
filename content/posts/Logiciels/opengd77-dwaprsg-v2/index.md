@@ -9,6 +9,10 @@ author: "F4EGM"
 slug: "opengd77-dwaprsg-v2"
 ShowToc: true
 TocOpen: true
+cover:
+  image: "credits.png"
+  alt: "Crédits OpenGD77 avec les fonctions Dual Watch et APRS Guard de F4EGM"
+  relative: true
 ---
 
 J'utilise un **TYT UV-390 GPS**, sous OpenGD77, notamment pour les réseaux de transpondeurs et de relais interconnectés. J'ai apporté deux modifications au firmware : **Dual Watch RX/TX**, pour écouter alternativement les fréquences de réception et d'émission d'un canal analogique, et **APRS Guard**, pour éviter qu'une balise APRS automatique coupe une réception en cours.

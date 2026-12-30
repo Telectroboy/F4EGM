@@ -10,9 +10,10 @@ tags: ["OpenGD77", "TYT UV-390 GPS", "MD-UV390", "firmware", "Dual Watch", "VHF"
 ShowToc: true
 TocOpen: true
 cover:
-  image: "images/illustration-tyt-uv390-gps.png"
-  alt: "Illustration générée d'un poste TYT, écran OpenGD77 avec RX/TX Watch activé"
-  caption: "Illustration générée : les captures plus bas proviennent du vrai UV-390 GPS testé."
+  image: "images/quick-menu-dualwatch.png"
+  alt: "Menu RX/TX Watch sur le TYT UV-390 GPS de F4EGM"
+  relative: true
+  caption: "Capture du TYT UV-390 GPS sous OpenGD77 V8.1."
 ---
 
 J'utilise **OpenGD77 sur un TYT UV-390 GPS**, également référencé dans la famille MD-UV390. Sur une mémoire de transpondeur, mon poste reçoit la fréquence de sortie et émet sur la fréquence d'entrée. Je voulais pouvoir **écouter les deux fréquences**, sans changer de mémoire ni perdre la fréquence d'émission normale du canal.
@@ -86,10 +87,6 @@ La V8.1 identifie cette variante sur l'écran d'informations du firmware avec la
 ![Crédits OpenGD77 avec F4EGM](images/credits-f4egm.png)
 
 Les six captures précédentes sont issues du **vrai poste**, sous OpenGD77 V8.1. Le matériel utilisé est un **TYT UV-390 GPS**, et non un modèle UV-390 Plus 10 W. Le fichier à flasher porte toutefois le préfixe `MDUV380`, qui correspond à la cible de compilation utilisée pour cette famille.
-
-![Vue d'illustration du portable TYT avec le menu Dual Watch](images/illustration-tyt-uv390-gps.png)
-
-*Cette image du poste est une **illustration générée**. Elle ne remplace pas une photographie de mon exemplaire. Les six captures d'écran du firmware, elles, proviennent bien du poste testé.*
 
 ## Sauvegarde du choix par canal : fonctionnement interne
 

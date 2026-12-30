@@ -2,6 +2,10 @@
 date = '2026-02-08T14:35:03+01:00'
 draft = false
 title = 'Premier Post'
+
+[cover]
+image = "/images/fondF4EGM.png"
+alt = "Illustration de la station radio, des antennes et de l’électronique"
 +++
 Bienvenue sur ce blog.
 

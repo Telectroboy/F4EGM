@@ -5,15 +5,11 @@ draft: false
 description: "Reverse engineering du firmware GD32, réutilisation de PLAN13 et de l’APRS OpenGD77, cartographie Flash/NAND et mesures mémoire d’un portage satellite encore expérimental."
 slug: "anytone-d578uv-pro-mode-satellite-opengd77"
 cover:
-  image: "cover.webp"
+  image: "anytone-d578uv-pro.png"
+  alt: "AnyTone D578UV PRO avec son microphone et sa façade d’origine"
+  relative: true
+  caption: "Photo issue de la documentation AnyTone. Le mode satellite décrit ici est un projet expérimental."
 ---
-![Photo du D578 provenant de la documentation d'origine constructeur.](https://github.com/user-attachments/assets/e1812694-bc1d-4ef7-96be-d9d9aaf09cea)
-
-![Concept du mode Satellite pour AnyTone D578UV PRO, avec radio mobile, satellite et Terre](cover.webp)
-
-
-*Illustration conceptuelle. L’écran représenté n’est pas une photographie d’un firmware déjà installé sur le D578.*
-
 L’AnyTone D578UV PRO est un mobile VHF/UHF capable de fonctionner en FM et en DMR, avec deux voies radio et un GPS. Il lui manque pourtant une fonction particulièrement pratique en trafic satellite : **la prédiction des passages associée à une correction Doppler indépendante des fréquences de réception et d’émission**. Elle existe déjà dans OpenGD77 sur d’autres postes, notamment le TYT MD-9600. Elle a aussi existé dans le firmware constructeur du portable AnyTone D878.
 
 L’objectif de ce projet est d’intégrer ce mode Satellite au **D578UV PRO à microcontrôleur GD32**, sans perdre les fonctions radio courantes. Il ne s’agit pas de remplacer tout le firmware AnyTone par OpenGD77, mais d’en réutiliser le moteur orbital, l’interface et l’émission APRS, puis de raccorder ces éléments au matériel du D578.

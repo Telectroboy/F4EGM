@@ -2,6 +2,10 @@
 date = '2026-02-09T15:26:50+01:00'
 draft = false
 title = 'About'
+
+[cover]
+image = "/images/papermod_header_logo_f4egm.png"
+alt = "F4EGM Radio et Tech"
 +++
 ## F4EGM – Radio Amateur Station
 

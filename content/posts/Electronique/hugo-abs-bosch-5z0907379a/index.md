@@ -19,6 +19,11 @@ tags:
 categories:
   - Automobile
   - Électronique
+cover:
+  image: "images/cover.png"
+  alt: "Étude du bloc ABS Bosch 8.0 sur banc Debian"
+  relative: true
+  hiddenInSingle: true
 ---
 
 ![Bosch ABS 8.0 5Z0 907 379 A sur banc Debian](images/cover.png)
