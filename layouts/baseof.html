@@ -14,6 +14,13 @@
 
 <head>
     {{- partial "head.html" . }}
+    {{ if and .IsPage (eq .Section "posts") }}
+    <script>
+      try {
+        if (localStorage.getItem('f4egm-reading') === 'wide') document.documentElement.dataset.reading = 'wide';
+      } catch (_) {}
+    </script>
+    {{ end }}
 </head>
 
 {{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
@@ -23,6 +30,30 @@
 {{- end }}
     {{ partialCached "header.html" . .Page -}}
     <main class="main">
+        {{ if and .IsPage (eq .Section "posts") }}
+        <button type="button" class="reading-width" id="reading-width" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M2 4v16M22 4v16M5 12h14M9 8l-4 4 4 4M15 8l4 4-4 4"/>
+          </svg>
+          <span>Pleine largeur</span>
+        </button>
+        <script>
+          (() => {
+            const button = document.getElementById('reading-width');
+            const root = document.documentElement;
+            const update = () => {
+              button.querySelector('span').textContent = root.dataset.reading === 'wide' ? 'Lecture centrée' : 'Pleine largeur';
+            };
+            button.hidden = false;
+            update();
+            button.addEventListener('click', () => {
+              root.dataset.reading = root.dataset.reading === 'wide' ? 'center' : 'wide';
+              update();
+              try { localStorage.setItem('f4egm-reading', root.dataset.reading); } catch (_) {}
+            });
+          })();
+        </script>
+        {{ end }}
         {{- block "main" . }}{{ end }}
     </main>
     {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}

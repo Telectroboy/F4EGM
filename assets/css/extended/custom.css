@@ -37,7 +37,7 @@ body::before {
 .main {max-width:1060px;margin:20px auto;padding:clamp(16px,3vw,36px);border-radius:14px}
 .footer {border-radius:12px 12px 0 0;color:var(--secondary)}
 .main:has(> article.post-entry), .main:has(> article.first-entry) {
-  display:grid;max-width:1400px;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
+  display:grid;width:94%;max-width:1380px;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
 }
 .main > :not(article.post-entry), .main > article.first-entry {grid-column:1/-1;min-width:0}
 .main > article.post-entry {margin:0;min-width:0;border-radius:14px;box-shadow:0 4px 12px #071c3010}
@@ -76,13 +76,58 @@ a:focus-visible,button:focus-visible {outline:3px solid var(--accent);outline-of
   .first-entry .entry-header h2 {font-size:26px}
 }
 
-/* Les articles occupent la fenêtre, indépendamment de la grille des listes. */
+/* Lecture centrée, avec un mode large pour les outils et schémas. */
 .main:has(> article.post-single) {
-  width: 100%;
-  max-width: none;
+  width: 88%;
+  max-width: 1160px;
   padding-inline: clamp(16px, 2.5vw, 48px);
 }
 .post-single .post-content {overflow-wrap: anywhere}
 .post-single .post-content :is(img,video,iframe,svg) {max-width:100%}
 .post-single .post-content img:not(.in-text) {margin-inline:auto}
 .post-single .post-content iframe[width="100%"] {display:block;width:100%}
+
+.main:has(> article.post-single), .main:has(> .first-entry), .main:has(> .post-entry) {
+  box-shadow:0 6px 24px #071c3033;
+}
+.reading-width {display:none}
+@media(min-width:901px){
+  html[data-reading="wide"] .main:has(> article.post-single) {width:100%;max-width:none}
+  .reading-width:not([hidden]) {
+    display:inline-flex;align-items:center;gap:8px;float:right;position:relative;z-index:1;
+    color:var(--accent);background:var(--entry);border:1px solid var(--border);
+    font-size:14px;font-weight:600;line-height:1.3;padding:10px 14px;border-radius:20px;margin:0 0 12px 16px
+  }
+  .reading-width:hover {border-color:var(--accent)}
+  .reading-width svg {width:18px;height:18px}
+  .post-single .post-title {clear:both}
+}
+@media(max-width:900px){
+  .main:has(> article.post-single),.main:has(> .first-entry),.main:has(> .post-entry) {width:calc(100% - 24px)}
+}
+@media(max-width:540px){
+  .main:has(> article.post-single),.main:has(> .first-entry),.main:has(> .post-entry) {width:calc(100% - 12px);padding-inline:14px}
+}
+.main > .first-entry {
+  background:var(--entry);border:1px solid var(--border);border-radius:14px;
+  padding:clamp(16px,2vw,30px);overflow:hidden
+}
+.first-entry .entry-header {display:block}
+.first-entry .entry-header::before {
+  content:"À la une";display:block;color:var(--accent);font-size:13px;font-weight:750;
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px
+}
+.first-entry .entry-header h2 {font-size:clamp(25px,2.4vw,36px);line-height:1.18}
+.first-entry .entry-content {display:block;line-height:1.55}
+.main > :is(.first-entry,.post-entry):hover h2 {color:var(--accent)}
+.post-entry .entry-content {-webkit-line-clamp:3}
+@media(min-width:960px){
+  .main > .first-entry:has(> .entry-cover) {
+    display:grid;grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);
+    grid-template-rows:auto auto auto;align-content:center;column-gap:clamp(24px,3vw,48px)
+  }
+  .first-entry .entry-cover {grid-column:1;grid-row:1/4;align-self:center;margin:0}
+  .first-entry .entry-cover img {height:auto;max-height:350px}
+  .first-entry .entry-header {align-self:end}
+  .first-entry .entry-footer {align-self:start}
+}
