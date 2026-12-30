@@ -1,0 +1,80 @@
+<section id="balun-calculators" aria-label="Calculateurs de ROS et de choke">
+  <style>
+    #balun-calculators form { border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+    #balun-calculators h3 { margin: 0 0 .45rem; }
+    #balun-calculators p { margin: .65rem 0 0; }
+    #balun-calculators .rf-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .6rem 1rem; margin-top: .75rem; }
+    #balun-calculators label { display: grid; gap: .2rem; font-size: .9em; }
+    #balun-calculators input { width: 100%; padding: .35rem .5rem; border: 1px solid var(--secondary); border-radius: 6px; background: var(--theme); color: var(--primary); }
+    #balun-calculators output { display: block; margin-top: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <form data-ros>
+    <h3>ROS sur un coax de 50 Ω</h3>
+    <p>Entre l’impédance mesurée entre les deux bornes de la charge. Essaie 50 + j0 Ω, puis 50 + j25 Ω.</p>
+    <div class="rf-fields">
+      <label>Résistance R (Ω)<input type="number" step="any" min="0" value="50" name="resistance" required></label>
+      <label>Réactance X (Ω)<input type="number" step="any" value="0" name="reactance" required></label>
+    </div>
+    <output aria-live="polite"></output>
+  </form>
+
+  <form data-choke>
+    <h3>Chokes en série sur un banc 50 Ω</h3>
+    <p>Prends R et X en mode commun, à la même fréquence pour les deux chokes. Mets le second à 0 + j0 Ω pour retirer son effet du modèle.</p>
+    <div class="rf-fields">
+      <label>Choke 1 · R (Ω)<input type="number" step="any" min="0" value="2000" name="resistance1" required></label>
+      <label>Choke 1 · X (Ω)<input type="number" step="any" value="0" name="reactance1" required></label>
+      <label>Choke 2 · R (Ω)<input type="number" step="any" min="0" value="2000" name="resistance2" required></label>
+      <label>Choke 2 · X (Ω)<input type="number" step="any" value="0" name="reactance2" required></label>
+    </div>
+    <output aria-live="polite"></output>
+  </form>
+
+  <noscript>Avec JavaScript désactivé, les formules et l’exemple chiffré restent disponibles dans l’article.</noscript>
+</section>
+<script>
+(() => {
+  const panel = document.getElementById("balun-calculators");
+  const number = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2 });
+  const impedance = (resistance, reactance) =>
+    `${number.format(resistance)} ${reactance < 0 ? "−" : "+"} j${number.format(Math.abs(reactance))} Ω`;
+  const attenuation = (resistance, reactance) =>
+    20 * Math.log10(Math.hypot((100 + resistance) / 100, reactance / 100));
+
+  function bindCalculator(selector, calculate) {
+    const form = panel.querySelector(selector);
+    const inputs = Array.from(form.querySelectorAll("input"));
+    const output = form.querySelector("output");
+
+    const update = () => {
+      if (inputs.some(input => !input.validity.valid || !Number.isFinite(input.valueAsNumber))) {
+        output.value = "Renseigne chaque champ. La résistance doit être positive ou nulle.";
+        return;
+      }
+      const result = calculate(...inputs.map(input => input.valueAsNumber));
+      output.value = result;
+    };
+
+    form.addEventListener("input", update);
+    form.addEventListener("submit", event => event.preventDefault());
+    update();
+  }
+
+  bindCalculator("[data-ros]", (resistance, reactance) => {
+    const gamma = Math.hypot(resistance - 50, reactance) / Math.hypot(resistance + 50, reactance);
+    if (!Number.isFinite(gamma)) return "Valeurs hors plage de calcul.";
+    const swr = gamma < 1 ? number.format((1 + gamma) / (1 - gamma)) : "∞";
+    return `ROS ${swr}:1 · puissance réfléchie ${number.format(gamma ** 2 * 100)} %`;
+  });
+
+  bindCalculator("[data-choke]", (resistance1, reactance1, resistance2, reactance2) => {
+    const resistance = resistance1 + resistance2;
+    const reactance = reactance1 + reactance2;
+    const single = attenuation(resistance1, reactance1);
+    const pair = attenuation(resistance, reactance);
+    if (![single, pair].every(Number.isFinite)) return "Valeurs hors plage de calcul.";
+    return `Choke 1 seul : ${number.format(single)} dB · Ensemble : ${number.format(pair)} dB · Z totale : ${impedance(resistance, reactance)}`;
+  });
+})();
+</script>
