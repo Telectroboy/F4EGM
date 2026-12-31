@@ -8,7 +8,7 @@ description: "Après le passage au PEI, Klipper propose 31,6 Hz sur l’axe Y. L
 summary: "Ma pince ADXL345 adaptée au plateau PEI, trois essais sur l’axe Y et le maillage à chaud. STL et relevés à télécharger."
 tags: ["Impression 3D", "Sidewinder X2", "Klipper", "ADXL345", "PEI"]
 cover:
-  image: "/posts/mecanique/x2-pince-adxl345.png"
+  image: "/posts/mecanique/x2-pince-adxl345.png?v=195"
   alt: "Pince ADXL345 modifiée et coupe du mors ouvert à 5,7 mm"
   hiddenInSingle: true
 ---
@@ -18,9 +18,9 @@ Depuis que j’ai installé [cette plaque flexible PEI de 310 mm](https://www.am
 
 J’ai mesuré **5,7 mm au bord du plateau, toutes couches comprises**. Sur la pince de [freakyDude](https://www.thingiverse.com/thing:5511453), j’ai décalé le mors court de 1,9 mm. L’ouverture passe ainsi de 3,8 à 5,7 mm sans toucher à la fixation du capteur.
 
-[![Vue de la pince et détail de l’ouverture de 5,7 mm](/posts/mecanique/x2-pince-adxl345.png)](/posts/mecanique/x2-pince-adxl345.png)
+[![Vue de la pince et détail de l’ouverture de 5,7 mm](/posts/mecanique/x2-pince-adxl345.png?v=195)](/posts/mecanique/x2-pince-adxl345.png?v=195)
 
-**[Télécharger la pince STL et les relevés CSV (ZIP)](/posts/mecanique/x2-adxl345-57.zip)**
+**[Télécharger la pince STL et les relevés CSV (ZIP)](/posts/mecanique/x2-adxl345-57.zip?v=195)**
 
 Mesurez votre plateau avant d’imprimer, je n’ai ajouté aucun jeu. Pour une première installation, récupérez aussi la pièce `fd-ADXL345_Mount_V2` sur [Thingiverse](https://www.thingiverse.com/thing:5511453). L’adaptation de la pince est sous [licence CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).
 
@@ -44,6 +44,6 @@ Avec l’ADXL345 sur la tête, Klipper recommande **MZV à 49,6 Hz en X**. J’a
 
 Une fois le capteur retiré, j’ai enregistré le profil `PEI_70`. Sur les 25 points palpés, l’écart entre le point le plus bas et le plus haut atteint **0,185 mm**.
 
-[![Maillage à 70 °C, de −0,053 à +0,132 mm sur 25 points](/posts/mecanique/x2-maillage-70.png)](/posts/mecanique/x2-maillage-70.png)
+[![Maillage à 70 °C, de −0,053 à +0,132 mm sur 25 points](/posts/mecanique/x2-maillage-70.png?v=195)](/posts/mecanique/x2-maillage-70.png?v=195)
 
 Pour refaire les mesures sur votre machine, voici [le montage de freakyDude](https://blog.freakydu.de/posts/2023-03-22-install_adxl345_calibrate_inputshaper_sidwinder_x2/) et [la procédure Klipper](https://www.klipper3d.org/Measuring_Resonances.html).
